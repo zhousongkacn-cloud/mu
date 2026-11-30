@@ -1,31 +1,47 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v283.jpg?v=1794310853091" group-title="U17世界杯",U17世界杯 | 比利时U17 vs 沙特阿拉伯U17 | 1-0 | 直播10 | 直播10
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_429_v8400.jpg?v=1794310853091" group-title="CBA",CBA | 《球你别说了》大咖复盘中国男篮兵败黎巴嫩 vs | 0-0 | 中文解说25 | 中文解说25
+https://live01-cn-ali.kdptepw.cn/live/65217175_tsc.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v283.jpg?v=1794310853091" group-title="U17世界杯",U17世界杯 | 比利时U17 vs 沙特阿拉伯U17 | 2-0 | 直播10 | 直播10
 https://hello.ooo0ooo.top/live/4673481.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v283.jpg?v=1794310853091" group-title="U17世界杯",U17世界杯 | 比利时U17 vs 沙特阿拉伯U17 | 1-0 | 直播10 | 原声8
-https://pul-tenm.gkykp.com/live/sd-1-4673481.m3u8?txSecret=9c1c1599ca6e335cf15f87b6ff08b13f&txTime=6B0EDD30
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v270.jpg?v=1794310853091" group-title="U17世界杯",U17世界杯 | 巴西U17 vs 莫桑比克U17 | 4-0 | 直播9 | 直播9
-https://hello.ooo0ooo.top/live/4673482.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v270.jpg?v=1794310853091" group-title="U17世界杯",U17世界杯 | 巴西U17 vs 莫桑比克U17 | 4-0 | 直播9 | 原声5
-https://pul-tenm.gkykp.com/live/sd-1-4673482.m3u8?txSecret=1a8e24c3c5254cfc8180e5dc516f8913&txTime=6B0EDD30
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/50-v90.jpg?v=1794310853091" group-title="塞尔超",塞尔超 | 泽蒙 vs 拉德尼基1923 | 1-4 | 直播50 | 直播50
-https://hello.ooo0ooo.top/live/4554680.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v283.jpg?v=1794310853091" group-title="U17世界杯",U17世界杯 | 比利时U17 vs 沙特阿拉伯U17 | 2-0 | 直播10 | 原声8
+https://pul-tenm.gkykp.com/live/sd-1-4673481.m3u8?txSecret=ed75a1ecc838291ecf4442849a72eea5&txTime=6B0EE078
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v282.jpg?v=1794310853091" group-title="U17世界杯",U17世界杯 | 墨西哥U17 vs 阿根廷U17 | 0-0 | 直播4 | 直播4
+https://hello.ooo0ooo.top/live/4673476.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v282.jpg?v=1794310853091" group-title="U17世界杯",U17世界杯 | 墨西哥U17 vs 阿根廷U17 | 0-0 | 直播4 | 原声14
+https://pul-tenm.gkykp.com/live/sd-1-4673476.m3u8?txSecret=ce408fa4695977ad0e763fa10d623027&txTime=6B0EE078
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v320.jpg?v=1794310853091" group-title="俄甲",俄甲 | 乌拉尔 vs 雅罗斯拉夫尔辛尼克 | 1-0 | 直播5 | 直播5
 https://hello.ooo0ooo.top/live/4576585.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v320.jpg?v=1794310853091" group-title="俄甲",俄甲 | 乌拉尔 vs 雅罗斯拉夫尔辛尼克 | 1-0 | 直播5 | 原声1
-https://pul-tenm.gkykp.com/live/sd-1-4576585.m3u8?txSecret=a291a947456b510a99d72d034ab9d642&txTime=6B0EDD30
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v311.jpg?v=1794310853091" group-title="印度甲",印度甲 | 纳加兰 vs 甸普 | 3-1 | 直播1 | 直播1
-https://hello.ooo0ooo.top/live/4660101.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v311.jpg?v=1794310853091" group-title="印度甲",印度甲 | 纳加兰 vs 甸普 | 3-1 | 直播1 | 原声4
-https://pul-tenm.gkykp.com/live/sd-1-4660101.m3u8?txSecret=d339d46230e167ec84d53670b6e6d281&txTime=6B0EDD30
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v301.jpg?v=1794310853091" group-title="印度超",印度超 | 东北联 vs 旁遮普 | 1-0 | 直播6 | 直播6
-https://hello.ooo0ooo.top/live/4655878.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v301.jpg?v=1794310853091" group-title="印度超",印度超 | 东北联 vs 旁遮普 | 1-0 | 直播6 | 原声9
-https://pul-tenm.gkykp.com/live/sd-1-4655878.m3u8?txSecret=c0a9ac498bdd7425626989f014ce62ca&txTime=6B0EDD30
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v210.jpg?v=1794310853091" group-title="国际友谊",国际友谊 | 意大利女足U23 vs 葡萄牙女足U23 | 3-0 | 直播21 | 直播21
+https://pul-tenm.gkykp.com/live/sd-1-4576585.m3u8?txSecret=a12509968035ee46c57a4b9ed15a028d&txTime=6B0EE078
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v210.jpg?v=1794310853091" group-title="国际友谊",国际友谊 | 意大利女足U23 vs 葡萄牙女足U23 | 4-0 | 直播21 | 直播21
 https://hello.ooo0ooo.top/live/4672529.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v210.jpg?v=1794310853091" group-title="国际友谊",国际友谊 | 意大利女足U23 vs 葡萄牙女足U23 | 3-0 | 直播21 | 原声13
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v210.jpg?v=1794310853091" group-title="国际友谊",国际友谊 | 意大利女足U23 vs 葡萄牙女足U23 | 4-0 | 直播21 | 原声13
 https://pul-tenm.gkykp.com/live/sd-1-4672529.m3u8?txSecret=8b652106530e38cce8f5435b76065837&txTime=6B0ED2E0
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/11-v283.jpg?v=1794310853091" group-title="U17世界杯",U17世界杯 | 爱尔兰U17 vs 科特迪瓦U17 | 0-0 | 直播11 | 直播11
 https://hello.ooo0ooo.top/live/4673474.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/11-v283.jpg?v=1794310853091" group-title="U17世界杯",U17世界杯 | 爱尔兰U17 vs 科特迪瓦U17 | 0-0 | 直播11 | 原声10
-https://pul-tenm.gkykp.com/live/sd-1-4673474.m3u8?txSecret=9c2c55e3713d8d18f8dbce619ed8f7d2&txTime=6B0EDD30
+https://pul-tenm.gkykp.com/live/sd-1-4673474.m3u8?txSecret=7214ae523ec752ef7da2a80382315784&txTime=6B0EE078
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v311.jpg?v=1794310853091" group-title="印度甲",印度甲 | 纳加兰 vs 甸普 | 3-1 | 直播1 | 直播1
+https://hello.ooo0ooo.top/live/4660101.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v311.jpg?v=1794310853091" group-title="印度甲",印度甲 | 纳加兰 vs 甸普 | 3-1 | 直播1 | 原声4
+https://pul-tenm.gkykp.com/live/sd-1-4660101.m3u8?txSecret=9896777a25707e0a0a569b09e2c4e9e2&txTime=6B0EE078
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/25-v193.jpg?v=1794310853091" group-title="格鲁甲",格鲁甲 | 古泰斯拖比度 vs 加格拉 | 0-0 | 直播25 | 直播25
+https://hello.ooo0ooo.top/live/4479636.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/25-v193.jpg?v=1794310853091" group-title="格鲁甲",格鲁甲 | 古泰斯拖比度 vs 加格拉 | 0-0 | 直播25 | 原声17
+https://pul-tenm.gkykp.com/live/sd-1-4479636.m3u8?txSecret=9ec0d3ab8e6f5cb3a2620e216d856cf9&txTime=6B0EE078
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/24-v208.jpg?v=1794310853091" group-title="格鲁甲",格鲁甲 | 鲁斯塔维 vs 斯帕里 | 0-0 | 直播24 | 直播24
+https://hello.ooo0ooo.top/live/4479635.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/24-v208.jpg?v=1794310853091" group-title="格鲁甲",格鲁甲 | 鲁斯塔维 vs 斯帕里 | 0-0 | 直播24 | 原声16
+https://pul-tenm.gkykp.com/live/sd-1-4479635.m3u8?txSecret=9d6b9c98d3d0988bee417f29a0be4ab6&txTime=6B0EE078
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v289.jpg?v=1794310853091" group-title="俄甲",俄甲 | 伊万诺沃 vs 叶尼塞 | 0-0 | 直播2 | 直播2
+https://hello.ooo0ooo.top/live/4576587.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v289.jpg?v=1794310853091" group-title="俄甲",俄甲 | 伊万诺沃 vs 叶尼塞 | 0-0 | 直播2 | 原声2
+https://pul-tenm.gkykp.com/live/sd-1-4576587.m3u8?txSecret=b1e26c62d880bfa539829a6086351a5b&txTime=6B0EE078
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/26-v191.jpg?v=1794310853091" group-title="亚美超",亚美超 | 卡潘宝山 vs 艾拉斯克特 | 0-0 | 直播26 | 直播26
+https://hello.ooo0ooo.top/live/4578962.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/26-v191.jpg?v=1794310853091" group-title="亚美超",亚美超 | 卡潘宝山 vs 艾拉斯克特 | 0-0 | 直播26 | 原声18
+https://pul-tenm.gkykp.com/live/sd-1-4578962.m3u8?txSecret=01e3ac37f735c40f02b3c778a7e97668&txTime=6B0EE078
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v301.jpg?v=1794310853091" group-title="印度超",印度超 | 东北联 vs 旁遮普 | 1-0 | 直播6 | 直播6
+https://hello.ooo0ooo.top/live/4655878.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v301.jpg?v=1794310853091" group-title="印度超",印度超 | 东北联 vs 旁遮普 | 1-0 | 直播6 | 原声9
+https://pul-tenm.gkykp.com/live/sd-1-4655878.m3u8?txSecret=b3ce972a92930f411810c77cee79922e&txTime=6B0EE078
