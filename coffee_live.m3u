@@ -1,9 +1,15 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v313.jpg?v=1794310853091" group-title="世预美",世预美 | 智利 vs 多米尼加 | 2-8 | 直播1 | 直播1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v313.jpg?v=1794310853091" group-title="世预美",世预美 | 智利 vs 多米尼加 | 12-16 | 直播1 | 直播1
 https://hello.ooo0ooo.top/live/3931142.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v313.jpg?v=1794310853091" group-title="世预美",世预美 | 智利 vs 多米尼加 | 2-8 | 直播1 | 原声3
-https://pul-tenm.gkykp.com/live/hd-en-2-3931142.m3u8?txSecret=4d52bdd63831fe797bd1b4cfa3fb09ab&txTime=6B0F4DB0
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v313.jpg?v=1794310853091" group-title="世预美",世预美 | 智利 vs 多米尼加 | 12-16 | 直播1 | 原声3
+https://pul-tenm.gkykp.com/live/hd-en-2-3931142.m3u8?txSecret=cf3c345fda26df9daeae4c905ea27f7b&txTime=6B0F50F8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/14-v268.jpg?v=1794310853091" group-title="牙买超",牙买超 | 金斯敦水房 vs 莫利尼斯联 | 0-0 | 直播14 | 直播14
 https://hello.ooo0ooo.top/live/4673509.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/14-v268.jpg?v=1794310853091" group-title="牙买超",牙买超 | 金斯敦水房 vs 莫利尼斯联 | 0-0 | 直播14 | 原声2
-https://pul-tenm.gkykp.com/live/sd-1-4673509.m3u8?txSecret=9e4f2825cce6a512f6ff4f1a54ac3f26&txTime=6B0F4DB0
+https://pul-tenm.gkykp.com/live/sd-1-4673509.m3u8?txSecret=1ff00a4badc222237f42da0825b21b98&txTime=6B0F5170
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2bc5dd83d6d15f000d58b22ec80d5ff7.png" group-title="世预美",世预美 | 巴西 vs 墨西哥 | 0-0 | 直播5 | 直播5
+https://hello.ooo0ooo.top/live/3931141.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2bc5dd83d6d15f000d58b22ec80d5ff7.png" group-title="世预美",世预美 | 巴西 vs 墨西哥 | 0-0 | 直播5 | 原声1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931141.m3u8?txSecret=7f3154849a2d97ebc8ba8488f6a6a17b&txTime=6B0F5170
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/207-v407.jpg?v=1794310853091" group-title="世预美",世预美 | 智利 vs 多米尼加 | 12-16 | 原声3 | 原声3
+https://pul-tenm.gkykp.com/live/hd-en-2-3931142.m3u8?txSecret=222da797c1047fc05e564a11feef223c&txTime=6B0F5170
