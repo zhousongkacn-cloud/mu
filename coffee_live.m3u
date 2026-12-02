@@ -1,61 +1,75 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/809-v31.jpg?v=1794310853091" group-title="西甲",西甲 | 皇家社会 vs 皇马 | 0-0 | 咪咕 | 咪咕
+https://live01-cn-ali.kdptepw.cn/live/15586398_tsc.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v323.jpg?v=1794310853091" group-title="德国杯",德国杯 | 勒沃库森 vs RB莱比锡 | 1-2 | 直播1 | 直播1
 https://hello.ooo0ooo.top/live/4664525.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v323.jpg?v=1794310853091" group-title="德国杯",德国杯 | 勒沃库森 vs RB莱比锡 | 1-2 | 直播1 | 原声10
-https://pul-tenm.gkykp.com/live/sd-1-4664525.m3u8?txSecret=18228db93e0eb319b2f83d969b11273d&txTime=6B11AA61
+https://pul-tenm.gkykp.com/live/sd-1-4664525.m3u8?txSecret=b6218d3da08e2aa3f7f8fdc9512b0d91&txTime=6B11ADA9
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v338.jpg?v=1794310853091" group-title="德国杯",德国杯 | 凯泽斯劳滕 vs 弗赖堡 | 0-1 | 直播3 | 直播3
 https://hello.ooo0ooo.top/live/4664521.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v338.jpg?v=1794310853091" group-title="德国杯",德国杯 | 凯泽斯劳滕 vs 弗赖堡 | 0-1 | 直播3 | 原声3
-https://pul-tenm.gkykp.com/live/sd-1-4664521.m3u8?txSecret=cba867abcc33b4dbce7e3744ece91452&txTime=6B11AA61
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/45-v119.jpg?v=1794310853091" group-title="欧女杯",欧女杯 | 迪奥斯捷尔女篮 vs 杰里斯女篮 | 29-29 | 直播45 | 直播45
-https://hello.ooo0ooo.top/live/3947252.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/30-v181.jpg?v=1794310853091" group-title="捷克杯",捷克杯 | 兹林 vs 比尔森 | 3-0 | 直播30 | 直播30
-https://hello.ooo0ooo.top/live/4668280.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/30-v181.jpg?v=1794310853091" group-title="捷克杯",捷克杯 | 兹林 vs 比尔森 | 3-0 | 直播30 | 原声22
-https://pul-tenm.gkykp.com/live/sd-1-4668280.m3u8?txSecret=3e12f3ae67b8eb152e39cf061cee69e0&txTime=6B11AA61
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/60-v64.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 卡拉马塔 vs 塞萨洛尼基 | 1-0 | 直播60 | 直播60
-https://hello.ooo0ooo.top/live/4631024.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/60-v64.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 卡拉马塔 vs 塞萨洛尼基 | 1-0 | 直播60 | 原声20
-https://pul-tenm.gkykp.com/live/sd-1-4631024.m3u8?txSecret=c3a8b4270001ee930a7781f752a277bf&txTime=6B11AA61
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/38-v139.jpg?v=1794310853091" group-title="波兰杯",波兰杯 | 奥波莱 vs 罗切霍茹夫 | 0-1 | 直播38 | 直播38
-https://hello.ooo0ooo.top/live/4666185.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/38-v139.jpg?v=1794310853091" group-title="波兰杯",波兰杯 | 奥波莱 vs 罗切霍茹夫 | 0-1 | 直播38 | 原声14
-https://pul-tenm.gkykp.com/live/sd-1-4666185.m3u8?txSecret=13915102b29d157bf7ea8a19fd81e521&txTime=6B11AA61
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/46-v107.jpg?v=1794310853091" group-title="欧女杯",欧女杯 | KP布尔诺女篮 vs 堪波巴索女篮 | 32-35 | 直播46 | 直播46
-https://hello.ooo0ooo.top/live/3947229.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/58-v70.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 雅典AEK vs 特里波利斯 | 0-0 | 直播58 | 直播58
-https://hello.ooo0ooo.top/live/4631021.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/58-v70.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 雅典AEK vs 特里波利斯 | 0-0 | 直播58 | 原声18
-https://pul-tenm.gkykp.com/live/sd-1-4631021.m3u8?txSecret=c48b49ce46347231ddd105bd4888b540&txTime=6B11AA61
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/59-v66.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 阿特罗米托斯 vs 赫里苏波利 | 0-0 | 直播59 | 直播59
-https://hello.ooo0ooo.top/live/4631023.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/59-v66.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 阿特罗米托斯 vs 赫里苏波利 | 0-0 | 直播59 | 原声19
-https://pul-tenm.gkykp.com/live/sd-1-4631023.m3u8?txSecret=8f469534b016c1ebda5abddf9275c8ce&txTime=6B11AA61
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/41-v133.jpg?v=1794310853091" group-title="罗杯",罗杯 | 布加勒斯特快速 vs UTA阿拉德 | 0-0 | 直播41 | 直播41
-https://hello.ooo0ooo.top/live/4630977.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/41-v133.jpg?v=1794310853091" group-title="罗杯",罗杯 | 布加勒斯特快速 vs UTA阿拉德 | 0-0 | 直播41 | 原声26
-https://pul-tenm.gkykp.com/live/sd-1-4630977.m3u8?txSecret=abf7660b19c623155edca95abaf3fbc0&txTime=6B11AA61
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/40-v134.jpg?v=1794310853091" group-title="罗杯",罗杯 | 蒂米什瓦拉 vs 胡内多阿拉 | 0-0 | 直播40 | 直播40
-https://hello.ooo0ooo.top/live/4630979.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/40-v134.jpg?v=1794310853091" group-title="罗杯",罗杯 | 蒂米什瓦拉 vs 胡内多阿拉 | 0-0 | 直播40 | 原声25
-https://pul-tenm.gkykp.com/live/sd-1-4630979.m3u8?txSecret=cef18adc30b1d8be432804d4f21eab7c&txTime=6B11AA61
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v310.jpg?v=1794310853091" group-title="国王杯",国王杯 | 休达 vs 加的斯 | 0-0 | 直播6 | 直播6
+https://pul-tenm.gkykp.com/live/sd-1-4664521.m3u8?txSecret=8745a2443b810de71e4a5562c3af02e3&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/47-v109.jpg?v=1794310853091" group-title="欧女杯",欧女杯 | BCC德索纳女篮 vs 布雷塔尼女篮 | 0-0 | 直播47 | 直播47
+https://hello.ooo0ooo.top/live/3946309.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/47-v109.jpg?v=1794310853091" group-title="欧女杯",欧女杯 | BCC德索纳女篮 vs 布雷塔尼女篮 | 0-0 | 直播47 | 原声12
+https://pul-tenm.gkykp.com/live/sd-2-3946309.m3u8?txSecret=1205ca0b3d7cc9cf326a6ef19687e7fb&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v331.jpg?v=1794310853091" group-title="国王杯",国王杯 | 圣特安德雷 vs 埃瓦尔 | 0-0 | 直播5 | 直播5
+https://hello.ooo0ooo.top/live/4673354.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v331.jpg?v=1794310853091" group-title="国王杯",国王杯 | 圣特安德雷 vs 埃瓦尔 | 0-0 | 直播5 | 原声6
+https://pul-tenm.gkykp.com/live/sd-1-4673354.m3u8?txSecret=5ab372942db799db1f1062d4d6b520be&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v310.jpg?v=1794310853091" group-title="国王杯",国王杯 | 休达 vs 加的斯 | 1-0 | 直播6 | 直播6
 https://hello.ooo0ooo.top/live/4673353.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v310.jpg?v=1794310853091" group-title="国王杯",国王杯 | 休达 vs 加的斯 | 0-0 | 直播6 | 原声23
-https://pul-tenm.gkykp.com/live/sd-1-4673353.m3u8?txSecret=355181223310a8085f0aa748adf90373&txTime=6B11AA61
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v310.jpg?v=1794310853091" group-title="国王杯",国王杯 | 休达 vs 加的斯 | 1-0 | 直播6 | 原声23
+https://pul-tenm.gkykp.com/live/sd-1-4673353.m3u8?txSecret=9b6f42f2fe7b830d3d553619193c59a0&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/42-v128.jpg?v=1794310853091" group-title="世女美预",世女美预 | 萨尔瓦多女足 vs 哥斯达黎加女足 | 0-0 | 直播42 | 直播42
+https://hello.ooo0ooo.top/live/4673898.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/42-v128.jpg?v=1794310853091" group-title="世女美预",世女美预 | 萨尔瓦多女足 vs 哥斯达黎加女足 | 0-0 | 直播42 | 原声11
+https://pul-tenm.gkykp.com/live/sd-1-4673898.m3u8?txSecret=e752ff723f444684117c86b8fa674ede&txTime=6B11ADA9
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/39-v134.jpg?v=1794310853091" group-title="土杯",土杯 | 阿梅德体育 vs 卡西亚卡 | 0-0 | 直播39 | 直播39
 https://hello.ooo0ooo.top/live/4667095.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/39-v134.jpg?v=1794310853091" group-title="土杯",土杯 | 阿梅德体育 vs 卡西亚卡 | 0-0 | 直播39 | 原声24
-https://pul-tenm.gkykp.com/live/sd-1-4667095.m3u8?txSecret=6b6cd59193e1b90e019a87830efa4fce&txTime=6B11AA61
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/61-v65.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 奥林匹亚科斯 vs 帕纳辛纳科斯 | 1-0 | 直播61 | 直播61
-https://hello.ooo0ooo.top/live/4631028.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/61-v65.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 奥林匹亚科斯 vs 帕纳辛纳科斯 | 1-0 | 直播61 | 原声21
-https://pul-tenm.gkykp.com/live/sd-1-4631028.m3u8?txSecret=00091ff350f8e68aee48131297c1ed3d&txTime=6B11AA61
+https://pul-tenm.gkykp.com/live/sd-1-4667095.m3u8?txSecret=0411fba9d3474f264f15d9b84e301cdc&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/45-v119.jpg?v=1794310853091" group-title="欧女杯",欧女杯 | 迪奥斯捷尔女篮 vs 杰里斯女篮 | 29-29 | 直播45 | 直播45
+https://hello.ooo0ooo.top/live/3947252.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/59-v66.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 阿特罗米托斯 vs 赫里苏波利 | 1-0 | 直播59 | 直播59
+https://hello.ooo0ooo.top/live/4631023.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/59-v66.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 阿特罗米托斯 vs 赫里苏波利 | 1-0 | 直播59 | 原声19
+https://pul-tenm.gkykp.com/live/sd-1-4631023.m3u8?txSecret=988d57619de3fa68f614572e0d90538a&txTime=6B11ADA9
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/75-v39.jpg?v=1794310853091" group-title="捷甲",捷甲 | 利贝雷茨 vs 俄斯特拉发 | 1-0 | 直播75 | 直播75
 https://hello.ooo0ooo.top/live/4568897.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/75-v39.jpg?v=1794310853091" group-title="捷甲",捷甲 | 利贝雷茨 vs 俄斯特拉发 | 1-0 | 直播75 | 原声2
-https://pul-tenm.gkykp.com/live/sd-1-4568897.m3u8?txSecret=dadf2766e4c81887c3fb3dd06598dfd2&txTime=6B11AA61
+https://pul-tenm.gkykp.com/live/sd-1-4568897.m3u8?txSecret=15c52d67cb1677265e61dab2021dfc30&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/60-v64.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 卡拉马塔 vs 塞萨洛尼基 | 2-0 | 直播60 | 直播60
+https://hello.ooo0ooo.top/live/4631024.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/60-v64.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 卡拉马塔 vs 塞萨洛尼基 | 2-0 | 直播60 | 原声20
+https://pul-tenm.gkykp.com/live/sd-1-4631024.m3u8?txSecret=180ed52fe3256ee802e14f88fa1ff52d&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/58-v70.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 雅典AEK vs 特里波利斯 | 0-0 | 直播58 | 直播58
+https://hello.ooo0ooo.top/live/4631021.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/58-v70.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 雅典AEK vs 特里波利斯 | 0-0 | 直播58 | 原声18
+https://pul-tenm.gkykp.com/live/sd-1-4631021.m3u8?txSecret=fb05182271837a2ce1abc384831f7df8&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/38-v139.jpg?v=1794310853091" group-title="波兰杯",波兰杯 | 奥波莱 vs 罗切霍茹夫 | 0-1 | 直播38 | 直播38
+https://hello.ooo0ooo.top/live/4666185.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/38-v139.jpg?v=1794310853091" group-title="波兰杯",波兰杯 | 奥波莱 vs 罗切霍茹夫 | 0-1 | 直播38 | 原声14
+https://pul-tenm.gkykp.com/live/sd-1-4666185.m3u8?txSecret=36a1c1898385a065b9edad9a22365bfb&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/48-v97.jpg?v=1794310853091" group-title="欧女杯",欧女杯 | 萨尔路易斯女篮 vs 塞尔维亚大学生女篮 | 0-0 | 直播48 | 直播48
+https://hello.ooo0ooo.top/live/3947206.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/48-v97.jpg?v=1794310853091" group-title="欧女杯",欧女杯 | 萨尔路易斯女篮 vs 塞尔维亚大学生女篮 | 0-0 | 直播48 | 原声13
+https://pul-tenm.gkykp.com/live/sd-2-3947206.m3u8?txSecret=ecc732a1dcf0883cd236ede15ef35486&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/41-v133.jpg?v=1794310853091" group-title="罗杯",罗杯 | 布加勒斯特快速 vs UTA阿拉德 | 0-0 | 直播41 | 直播41
+https://hello.ooo0ooo.top/live/4630977.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/41-v133.jpg?v=1794310853091" group-title="罗杯",罗杯 | 布加勒斯特快速 vs UTA阿拉德 | 0-0 | 直播41 | 原声26
+https://pul-tenm.gkykp.com/live/sd-1-4630977.m3u8?txSecret=cb7d1ae1f2243b3dc1e8a2f2b1ae15ff&txTime=6B11ADA9
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/44-v121.jpg?v=1794310853091" group-title="欧女杯",欧女杯 | 苏普朗女篮 vs 本菲卡女篮 | 29-28 | 直播44 | 直播44
 https://hello.ooo0ooo.top/live/3947298.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/44-v121.jpg?v=1794310853091" group-title="欧女杯",欧女杯 | 苏普朗女篮 vs 本菲卡女篮 | 29-28 | 直播44 | 原声17
-https://pul-tenm.gkykp.com/live/sd-2-3947298.m3u8?txSecret=4bcfa0d66091aa901103a057bdcf2ea9&txTime=6B11AA61
+https://pul-tenm.gkykp.com/live/sd-2-3947298.m3u8?txSecret=5e188597eea26c21e1b44a80f924cc4d&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/40-v134.jpg?v=1794310853091" group-title="罗杯",罗杯 | 蒂米什瓦拉 vs 胡内多阿拉 | 0-0 | 直播40 | 直播40
+https://hello.ooo0ooo.top/live/4630979.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/40-v134.jpg?v=1794310853091" group-title="罗杯",罗杯 | 蒂米什瓦拉 vs 胡内多阿拉 | 0-0 | 直播40 | 原声25
+https://pul-tenm.gkykp.com/live/sd-1-4630979.m3u8?txSecret=0a917891297b9ffa85f4dbea03f8ddf2&txTime=6B11ADA9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/46-v107.jpg?v=1794310853091" group-title="欧女杯",欧女杯 | KP布尔诺女篮 vs 堪波巴索女篮 | 38-43 | 直播46 | 直播46
+https://hello.ooo0ooo.top/live/3947229.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/61-v65.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 奥林匹亚科斯 vs 帕纳辛纳科斯 | 1-0 | 直播61 | 直播61
+https://hello.ooo0ooo.top/live/4631028.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/61-v65.jpg?v=1794310853091" group-title="希腊杯",希腊杯 | 奥林匹亚科斯 vs 帕纳辛纳科斯 | 1-0 | 直播61 | 原声21
+https://pul-tenm.gkykp.com/live/sd-1-4631028.m3u8?txSecret=1cffd27dc42d4cf6aff7683e04253ea5&txTime=6B11ADA9
