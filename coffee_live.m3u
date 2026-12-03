@@ -1,59 +1,61 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_409_v8622.jpg?v=1794310853091" group-title="NBA",NBA | 76人 vs 掘金 | 0-0 | 中文解说5 | 中文解说5
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_409_v8622.jpg?v=1794310853091" group-title="NBA",NBA | 76人 vs 掘金 | 3-7 | 中文解说5 | 中文解说5
 https://live01-cn-ali.kdptepw.cn/live/29718786_tsc.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_409_v8622.jpg?v=1794310853091" group-title="NBA",NBA | 76人 vs 掘金 | 0-0 | 中文解说5 | 直播20
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_409_v8622.jpg?v=1794310853091" group-title="NBA",NBA | 76人 vs 掘金 | 3-7 | 中文解说5 | 直播20
 https://hello.ooo0ooo.top/live/3931770.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_409_v8622.jpg?v=1794310853091" group-title="NBA",NBA | 76人 vs 掘金 | 0-0 | 中文解说5 | 原声16
-https://pul-tenm.gkykp.com/live/hd-en-2-3931770.m3u8?txSecret=5f10598ab08014d52e12e017a9840a4b&txTime=6B120208
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/44-v122.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 帕图 vs 皮涅鲁斯 | 49-59 | 直播44 | 直播44
-https://hello.ooo0ooo.top/live/3939717.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_409_v8622.jpg?v=1794310853091" group-title="NBA",NBA | 76人 vs 掘金 | 3-7 | 中文解说5 | 原声16
+https://pul-tenm.gkykp.com/live/hd-en-2-3931770.m3u8?txSecret=794324ab3477455ef52e5419069ebb7b&txTime=6B1205C8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v220.jpg?v=1794310853091" group-title="NBA",NBA | 活塞 vs 灰熊 | 7-9 | 直播21 | 直播21
+https://hello.ooo0ooo.top/live/3931769.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v220.jpg?v=1794310853091" group-title="NBA",NBA | 活塞 vs 灰熊 | 7-9 | 直播21 | 原声15
+https://pul-tenm.gkykp.com/live/hd-en-2-3931769.m3u8?txSecret=25bddeb8787a6d4307d27df34c46507c&txTime=6B1205C8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/30-v183.jpg?v=1794310853091" group-title="阿根廷杯",阿根廷杯 | 博卡青年 vs 普拉滕斯 | 1-0 | 直播30 | 直播30
 https://hello.ooo0ooo.top/live/4669992.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/30-v183.jpg?v=1794310853091" group-title="阿根廷杯",阿根廷杯 | 博卡青年 vs 普拉滕斯 | 1-0 | 直播30 | 原声3
-https://pul-tenm.gkykp.com/live/sd-1-4669992.m3u8?txSecret=935f9eac6ec0b09ffa70837dde2a29f2&txTime=6B120208
+https://pul-tenm.gkykp.com/live/sd-1-4669992.m3u8?txSecret=aa1943fb078924be08a5bd620900c7b6&txTime=6B1205C8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/33-v159.jpg?v=1794310853091" group-title="NCAA",NCAA | 东密歇根 vs 马萨诸塞大学 | 21-26 | 直播33 | 直播33
+https://hello.ooo0ooo.top/live/3951678.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/33-v159.jpg?v=1794310853091" group-title="NCAA",NCAA | 东密歇根 vs 马萨诸塞大学 | 21-26 | 直播33 | 原声5
+https://pul-tenm.gkykp.com/live/sd-2-3951678.m3u8?txSecret=47b25d248e0f6fd791546f0bbc6a6ed9&txTime=6B1204D9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v332.jpg?v=1794310853091" group-title="阿乙",阿乙 | 玛德恩 vs 阿特兰大竞技 | 1-1 | 直播5 | 直播5
+https://hello.ooo0ooo.top/live/4673997.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v332.jpg?v=1794310853091" group-title="阿乙",阿乙 | 玛德恩 vs 阿特兰大竞技 | 1-1 | 直播5 | 原声1
+https://pul-tenm.gkykp.com/live/sd-1-4673997.m3u8?txSecret=70a9457b22e687f09c9236c14f184b86&txTime=6B1205C8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v311.jpg?v=1794310853091" group-title="哥伦甲",哥伦甲 | 云斯卡尔达斯 vs 麦德林独立 | 1-0 | 直播6 | 直播6
 https://hello.ooo0ooo.top/live/4671064.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v311.jpg?v=1794310853091" group-title="哥伦甲",哥伦甲 | 云斯卡尔达斯 vs 麦德林独立 | 1-0 | 直播6 | 原声13
-https://pul-tenm.gkykp.com/live/sd-1-4671064.m3u8?txSecret=e3acc9dc76b3688ca63c97efd2e5be89&txTime=6B120208
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/41-v134.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 弗兰萨 vs 巴乌鲁 | 69-56 | 直播41 | 直播41
-https://hello.ooo0ooo.top/live/3939614.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v332.jpg?v=1794310853091" group-title="阿乙",阿乙 | 玛德恩 vs 阿特兰大竞技 | 0-1 | 直播5 | 直播5
-https://hello.ooo0ooo.top/live/4673997.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v332.jpg?v=1794310853091" group-title="阿乙",阿乙 | 玛德恩 vs 阿特兰大竞技 | 0-1 | 直播5 | 原声1
-https://pul-tenm.gkykp.com/live/sd-1-4673997.m3u8?txSecret=ff76b30ae9f5a1c18c3a427b0e97da6d&txTime=6B120208
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v292.jpg?v=1794310853091" group-title="玻利甲",玻利甲 | 最强者 vs 国民波托西 | 2-1 | 直播4 | 直播4
-https://hello.ooo0ooo.top/live/4661469.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v292.jpg?v=1794310853091" group-title="玻利甲",玻利甲 | 最强者 vs 国民波托西 | 2-1 | 直播4 | 原声7
-https://pul-tenm.gkykp.com/live/sd-1-4661469.m3u8?txSecret=a4fe40fd995e24b7656b869ba7670876&txTime=6B120208
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/40-v135.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 卡西亚斯 vs 乌法兹萨 | 48-60 | 直播40 | 直播40
-https://hello.ooo0ooo.top/live/3939603.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/40-v135.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 卡西亚斯 vs 乌法兹萨 | 48-60 | 直播40 | 原声9
-https://pul-tenm.gkykp.com/live/sd-2-3939603.m3u8?txSecret=de7a1f7186dfebc2d2f4cd8716dd8927&txTime=6B120208
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/45-v120.jpg?v=1794310853091" group-title="智利杯",智利杯 | 奥伊金斯 vs 科洛科洛 | 2-5 | 直播45 | 直播45
-https://hello.ooo0ooo.top/live/4673521.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/45-v120.jpg?v=1794310853091" group-title="智利杯",智利杯 | 奥伊金斯 vs 科洛科洛 | 2-5 | 直播45 | 原声6
-https://pul-tenm.gkykp.com/live/sd-1-4673521.m3u8?txSecret=b649e3bde4b124052160e0afe95fda3f&txTime=6B120208
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/31-v172.jpg?v=1794310853091" group-title="NCAA",NCAA | 新罕布什尔大学 vs 哈佛大学 | 31-20 | 直播31 | 直播31
+https://pul-tenm.gkykp.com/live/sd-1-4671064.m3u8?txSecret=f77d78e84a2f1966f59ac80bd56b9d2b&txTime=6B1205C8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/31-v172.jpg?v=1794310853091" group-title="NCAA",NCAA | 新罕布什尔大学 vs 哈佛大学 | 37-27 | 直播31 | 直播31
 https://hello.ooo0ooo.top/live/3949835.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/31-v172.jpg?v=1794310853091" group-title="NCAA",NCAA | 新罕布什尔大学 vs 哈佛大学 | 31-20 | 直播31 | 原声28
-https://pul-tenm.gkykp.com/live/sd-2-3949835.m3u8?txSecret=6b974cb8514008501858c691df4f52d5&txTime=6B120208
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/31-v172.jpg?v=1794310853091" group-title="NCAA",NCAA | 新罕布什尔大学 vs 哈佛大学 | 37-27 | 直播31 | 原声28
+https://pul-tenm.gkykp.com/live/sd-2-3949835.m3u8?txSecret=21b3408dd7c90c6a32cc1d09eb485556&txTime=6B1205C8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v314.jpg?v=1794310853091" group-title="美职业",美职业 | 新英格兰革命 vs 费城联合 | 0-0 | 直播7 | 直播7
 https://hello.ooo0ooo.top/live/4673875.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v314.jpg?v=1794310853091" group-title="美职业",美职业 | 新英格兰革命 vs 费城联合 | 0-0 | 直播7 | 原声14
-https://pul-tenm.gkykp.com/live/sd-1-4673875.m3u8?txSecret=ebb8487acb3c0414467e596676418be4&txTime=6B120208
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/32-v176.jpg?v=1794310853091" group-title="NCAA",NCAA | 密歇根州立大学 vs 明尼苏达大学 | 22-20 | 直播32 | 直播32
-https://hello.ooo0ooo.top/live/3952874.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/32-v176.jpg?v=1794310853091" group-title="NCAA",NCAA | 密歇根州立大学 vs 明尼苏达大学 | 22-20 | 直播32 | 原声29
-https://pul-tenm.gkykp.com/live/sd-2-3952874.m3u8?txSecret=9f377a911ab1042686ddc5ce6b09c5c2&txTime=6B120208
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/42-v129.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 尤尼奥科林蒂安 vs 福塔雷萨 | 70-46 | 直播42 | 直播42
-https://hello.ooo0ooo.top/live/3939625.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/42-v129.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 尤尼奥科林蒂安 vs 福塔雷萨 | 70-46 | 直播42 | 原声11
-https://pul-tenm.gkykp.com/live/sd-2-3939625.m3u8?txSecret=f5410b49869c7f6d87adf424237e0e00&txTime=6B120208
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/39-v135.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 圣荷塞 vs 博塔弗戈 | 62-68 | 直播39 | 直播39
+https://pul-tenm.gkykp.com/live/hd-en-1-4673875.m3u8?txSecret=2d1e86efd7d3595bbb1a0483f1bb83ed&txTime=6B1205C8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/39-v135.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 圣荷塞 vs 博塔弗戈 | 72-74 | 直播39 | 直播39
 https://hello.ooo0ooo.top/live/3939591.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/39-v135.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 圣荷塞 vs 博塔弗戈 | 62-68 | 直播39 | 原声8
-https://pul-tenm.gkykp.com/live/sd-2-3939591.m3u8?txSecret=989de3376a7e306f251bd107afb50f97&txTime=6B120208
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v220.jpg?v=1794310853091" group-title="NBA",NBA | 活塞 vs 灰熊 | 0-0 | 直播21 | 直播21
-https://hello.ooo0ooo.top/live/3931769.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v220.jpg?v=1794310853091" group-title="NBA",NBA | 活塞 vs 灰熊 | 0-0 | 直播21 | 原声15
-https://pul-tenm.gkykp.com/live/hd-en-2-3931769.m3u8?txSecret=062f31e7f6b9201e0b62132d8211e120&txTime=6B120208
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/39-v135.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 圣荷塞 vs 博塔弗戈 | 72-74 | 直播39 | 原声8
+https://pul-tenm.gkykp.com/live/sd-2-3939591.m3u8?txSecret=b288b8c6768e6daa9277ee3c25eb8dec&txTime=6B1205C8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/41-v134.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 弗兰萨 vs 巴乌鲁 | 84-63 | 直播41 | 直播41
+https://hello.ooo0ooo.top/live/3939614.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/40-v135.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 卡西亚斯 vs 乌法兹萨 | 52-74 | 直播40 | 直播40
+https://hello.ooo0ooo.top/live/3939603.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/40-v135.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 卡西亚斯 vs 乌法兹萨 | 52-74 | 直播40 | 原声9
+https://pul-tenm.gkykp.com/live/sd-2-3939603.m3u8?txSecret=296365132b7683ac8843ca01f4b8fda2&txTime=6B1205C8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v292.jpg?v=1794310853091" group-title="玻利甲",玻利甲 | 最强者 vs 国民波托西 | 2-2 | 直播4 | 直播4
+https://hello.ooo0ooo.top/live/4661469.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v292.jpg?v=1794310853091" group-title="玻利甲",玻利甲 | 最强者 vs 国民波托西 | 2-2 | 直播4 | 原声7
+https://pul-tenm.gkykp.com/live/sd-1-4661469.m3u8?txSecret=21c12ad96c7305e9f7c4492b8192b5b0&txTime=6B1205C8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/32-v176.jpg?v=1794310853091" group-title="NCAA",NCAA | 密歇根州立大学 vs 明尼苏达大学 | 32-32 | 直播32 | 直播32
+https://hello.ooo0ooo.top/live/3952874.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/32-v176.jpg?v=1794310853091" group-title="NCAA",NCAA | 密歇根州立大学 vs 明尼苏达大学 | 32-32 | 直播32 | 原声29
+https://pul-tenm.gkykp.com/live/sd-2-3952874.m3u8?txSecret=db2537376af033f595762b4930b0ec53&txTime=6B1205C8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/44-v122.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 帕图 vs 皮涅鲁斯 | 53-66 | 直播44 | 直播44
+https://hello.ooo0ooo.top/live/3939717.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/34-v158.jpg?v=1794310853091" group-title="NCAA",NCAA | 印第安纳大学波利斯分校 vs 罗伯莫里斯 | 24-33 | 直播34 | 直播34
+https://hello.ooo0ooo.top/live/3949836.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/42-v129.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 尤尼奥科林蒂安 vs 福塔雷萨 | 86-54 | 直播42 | 直播42
+https://hello.ooo0ooo.top/live/3939625.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/42-v129.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 尤尼奥科林蒂安 vs 福塔雷萨 | 86-54 | 直播42 | 原声11
+https://pul-tenm.gkykp.com/live/sd-2-3939625.m3u8?txSecret=d923fbe3c793e5565014f9686c69bfc6&txTime=6B1205C8
