@@ -1,15 +1,19 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/423-v8450.jpg?v=1794310853091" group-title="NBA",NBA | 开拓者 vs 爵士 | 15-30 | 中文解说19 | 中文解说19
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_423_v8450.jpg?v=1794310853091" group-title="NBA",NBA | 开拓者 vs 爵士 | 37-45 | 中文解说19 | 中文解说19
 https://live01-cn-ali.kdptepw.cn/live/66497790_tsc.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/423-v8450.jpg?v=1794310853091" group-title="NBA",NBA | 开拓者 vs 爵士 | 15-30 | 中文解说19 | 直播7
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_423_v8450.jpg?v=1794310853091" group-title="NBA",NBA | 开拓者 vs 爵士 | 37-45 | 中文解说19 | 直播7
 https://hello.ooo0ooo.top/live/3931782.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/423-v8450.jpg?v=1794310853091" group-title="NBA",NBA | 开拓者 vs 爵士 | 15-30 | 中文解说19 | 原声11
-https://pul-tenm.gkykp.com/live/hd-en-2-3931782.m3u8?txSecret=b480748b4d4508196d5652373ed2b146&txTime=6B138881
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_423_v8450.jpg?v=1794310853091" group-title="NBA",NBA | 开拓者 vs 爵士 | 37-45 | 中文解说19 | 原声11
+https://pul-tenm.gkykp.com/live/hd-en-2-3931782.m3u8?txSecret=b4d2531ba06ad5e37f73dba31580816b&txTime=6B138BC9
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v331.jpg?v=1794310853091" group-title="墨西超",墨西超 | 蒙特雷 vs 瓜达拉哈拉 | 0-0 | 直播1 | 直播1
 https://hello.ooo0ooo.top/live/4674213.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v331.jpg?v=1794310853091" group-title="墨西超",墨西超 | 蒙特雷 vs 瓜达拉哈拉 | 0-0 | 直播1 | 原声10
-https://pul-tenm.gkykp.com/live/sd-1-4674213.m3u8?txSecret=085a0daa1c571d87a93204375c167429&txTime=6B138881
+https://pul-tenm.gkykp.com/live/sd-1-4674213.m3u8?txSecret=7c222e2ded7f43805129b41eb133395c&txTime=6B138C40
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v297.jpg?v=1794310853091" group-title="印班超",印班超 | 班加罗尔根源 vs 斯图拉德 | 0-0 | 直播4 | 直播4
 https://hello.ooo0ooo.top/live/4672831.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v297.jpg?v=1794310853091" group-title="印班超",印班超 | 班加罗尔根源 vs 斯图拉德 | 0-0 | 直播4 | 原声9
-https://pul-tenm.gkykp.com/live/sd-1-4672831.m3u8?txSecret=07e4764e9074210a48eb435ee4be26bf&txTime=6B138881
+https://pul-tenm.gkykp.com/live/sd-1-4672831.m3u8?txSecret=b0cf6788cb0d4a0ea6beefe00f714df6&txTime=6B138C40
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/215-v361.jpg?v=1794310853091" group-title="NBA",NBA | 开拓者 vs 爵士 | 37-45 | 原声11 | 原声11
+https://pul-tenm.gkykp.com/live/hd-en-2-3931782.m3u8?txSecret=d31e296ea3643571a1bde5f8f88972b8&txTime=6B138C40
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/214-v348.jpg?v=1794310853091" group-title="墨西超",墨西超 | 蒙特雷 vs 瓜达拉哈拉 | 0-0 | 原声10 | 原声10
+https://pul-tenm.gkykp.com/live/sd-1-4674213.m3u8?txSecret=3a426fed763baaac3fe8d0e353765499&txTime=6B138BC9
