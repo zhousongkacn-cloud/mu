@@ -1,19 +1,15 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v318.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 米纳斯 vs 克鲁塞罗 | 50-46 | 直播7 | 直播7
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v318.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 米纳斯 vs 克鲁塞罗 | 60-57 | 直播7 | 直播7
 https://hello.ooo0ooo.top/live/3962431.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v282.jpg?v=1794310853091" group-title="NCAA",NCAA | 印第安纳大学 vs 西伊利诺大学 | 44-22 | 直播9 | 直播9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v282.jpg?v=1794310853091" group-title="NCAA",NCAA | 印第安纳大学 vs 西伊利诺大学 | 46-24 | 直播9 | 直播9
 https://hello.ooo0ooo.top/live/3952382.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v282.jpg?v=1794310853091" group-title="NCAA",NCAA | 印第安纳大学 vs 西伊利诺大学 | 44-22 | 直播9 | 原声6
-https://pul-tenm.gkykp.com/live/sd-2-3952382.m3u8?txSecret=70c7dc547e4a3f0b47be0294edc085e1&txTime=6B135041
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v330.jpg?v=1794310853091" group-title="巴拉甲",巴拉甲 | 鲁毕奥 vs 波特诺山丘 | 2-3 | 直播1 | 直播1
-https://hello.ooo0ooo.top/live/4631253.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v330.jpg?v=1794310853091" group-title="巴拉甲",巴拉甲 | 鲁毕奥 vs 波特诺山丘 | 2-3 | 直播1 | 原声2
-https://pul-tenm.gkykp.com/live/sd-1-4631253.m3u8?txSecret=e2349407cd88f6d159bf4bf02b52e296&txTime=6B135041
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v311.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 保利斯塔诺 vs 奥萨斯科 | 62-30 | 直播8 | 直播8
-https://hello.ooo0ooo.top/live/3939745.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v311.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 保利斯塔诺 vs 奥萨斯科 | 62-30 | 直播8 | 原声3
-https://pul-tenm.gkykp.com/live/sd-2-3939745.m3u8?txSecret=a2de1d40a6c5d48abadcee3f4f4277ec&txTime=6B135041
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v282.jpg?v=1794310853091" group-title="NCAA",NCAA | 印第安纳大学 vs 西伊利诺大学 | 46-24 | 直播9 | 原声6
+https://pul-tenm.gkykp.com/live/sd-2-3952382.m3u8?txSecret=13079bf4a05772882f7316aa8370424a&txTime=6B135401
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v305.jpg?v=1794310853091" group-title="乌拉甲",乌拉甲 | 蒙得维的亚 vs 佩纳罗尔 | 1-0 | 直播2 | 直播2
 https://hello.ooo0ooo.top/live/4674050.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v305.jpg?v=1794310853091" group-title="乌拉甲",乌拉甲 | 蒙得维的亚 vs 佩纳罗尔 | 1-0 | 直播2 | 原声5
-https://pul-tenm.gkykp.com/live/sd-1-4674050.m3u8?txSecret=8d95f62c1d2885fcf6a064d71df98528&txTime=6B135041
+https://pul-tenm.gkykp.com/live/sd-1-4674050.m3u8?txSecret=eaf9c2bf898299e1dbb9f5e77a467229&txTime=6B135401
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v311.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 保利斯塔诺 vs 奥萨斯科 | 70-43 | 直播8 | 直播8
+https://hello.ooo0ooo.top/live/3939745.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v311.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 保利斯塔诺 vs 奥萨斯科 | 70-43 | 直播8 | 原声3
+https://pul-tenm.gkykp.com/live/sd-2-3939745.m3u8?txSecret=5aa441fedd72df46a34e54e5de0f7b59&txTime=6B135401
