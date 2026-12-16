@@ -1,11 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_417_v8574.jpg?v=1794310853091" group-title="NBA",NBA | 骑士 vs 马刺 | 92-94 | 中文解说13 | 中文解说13
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/417-v8574.jpg?v=1794310853091" group-title="NBA",NBA | 骑士 vs 马刺 | 105-105 | 中文解说13 | 中文解说13
 https://hdl4.hzzdkj.cn/live/99897223.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_417_v8574.jpg?v=1794310853091" group-title="NBA",NBA | 骑士 vs 马刺 | 92-94 | 中文解说13 | 直播2
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/417-v8574.jpg?v=1794310853091" group-title="NBA",NBA | 骑士 vs 马刺 | 105-105 | 中文解说13 | 直播2
 https://hello.ooo0ooo.top/live/3931808.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/qq_417_v8574.jpg?v=1794310853091" group-title="NBA",NBA | 骑士 vs 马刺 | 92-94 | 中文解说13 | 原声13
-https://pul-tenm.gkykp.com/live/hd-en-2-3931808.m3u8?txSecret=207122ed0685dfb526ebcfffd5f5a6bf&txTime=6B235378
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v359.jpg?v=1794310853091" group-title="NCAA",NCAA | 维克森林大学 vs 加德纳韦伯大学 | 56-37 | 直播4 | 直播4
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/417-v8574.jpg?v=1794310853091" group-title="NBA",NBA | 骑士 vs 马刺 | 105-105 | 中文解说13 | 原声13
+https://pul-tenm.gkykp.com/live/hd-en-2-3931808.m3u8?txSecret=b2bbaf6a7660c78a7de6c51f5aa810b4&txTime=6B2356C0
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v359.jpg?v=1794310853091" group-title="NCAA",NCAA | 维克森林大学 vs 加德纳韦伯大学 | 67-46 | 直播4 | 直播4
 https://hello.ooo0ooo.top/live/3951552.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v359.jpg?v=1794310853091" group-title="NCAA",NCAA | 维克森林大学 vs 加德纳韦伯大学 | 56-37 | 直播4 | 原声3
-https://pul-tenm.gkykp.com/live/sd-2-3951552.m3u8?txSecret=e0cbad41a04f5b828ddbc41294f55edc&txTime=6B235378
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v359.jpg?v=1794310853091" group-title="NCAA",NCAA | 维克森林大学 vs 加德纳韦伯大学 | 67-46 | 直播4 | 原声3
+https://pul-tenm.gkykp.com/live/sd-2-3951552.m3u8?txSecret=1816d672c20b12c6ad3539eb95b99eb4&txTime=6B235738
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/217-v393.jpg?v=1794310853091" group-title="NBA",NBA | 骑士 vs 马刺 | 105-105 | 原声13 | 原声13
+https://pul-tenm.gkykp.com/live/hd-en-2-3931808.m3u8?txSecret=a01bb0e663cb0344a8bdd755f2ee2730&txTime=6B235738
