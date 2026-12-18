@@ -1,11 +1,19 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v382.jpg?v=1794310853091" group-title="NBA",NBA | 掘金 vs 老鹰 | 45-34 | 直播6 | 直播6
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v382.jpg?v=1794310853091" group-title="NBA",NBA | 掘金 vs 老鹰 | 62-46 | 直播6 | 直播6
 https://hello.ooo0ooo.top/live/3931825.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v382.jpg?v=1794310853091" group-title="NBA",NBA | 掘金 vs 老鹰 | 45-34 | 直播6 | 高清6
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v382.jpg?v=1794310853091" group-title="NBA",NBA | 掘金 vs 老鹰 | 62-46 | 直播6 | 高清6
 https://hello.ooo0ooo.top/play/3931825.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v382.jpg?v=1794310853091" group-title="NBA",NBA | 掘金 vs 老鹰 | 45-34 | 直播6 | 原声1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931825.m3u8?txSecret=622c88828af5eec77cc298ec624c1957&txTime=6B25EF71
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v407.jpg?v=1794310853091" group-title="NCAA",NCAA | 杜克大学 vs 格兰布林大学 | 70-54 | 直播1 | 直播1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v382.jpg?v=1794310853091" group-title="NBA",NBA | 掘金 vs 老鹰 | 62-46 | 直播6 | 原声1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931825.m3u8?txSecret=090cb024f4661fb58f5d25cb8d243c0f&txTime=6B25F2B8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/167ceec58ef1bea19f6887741fbcc9bf.png" group-title="NCAA",NCAA | 爱荷华大学 vs 贝桑库克曼大学 | 35-21 | 直播3 | 直播3
+https://hello.ooo0ooo.top/live/3952385.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/167ceec58ef1bea19f6887741fbcc9bf.png" group-title="NCAA",NCAA | 爱荷华大学 vs 贝桑库克曼大学 | 35-21 | 直播3 | 原声4
+https://pul-tenm.gkykp.com/live/sd-2-3952385.m3u8?txSecret=28064f17fed3a16fd865e84b4bb07737&txTime=6B25F2B8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v407.jpg?v=1794310853091" group-title="NCAA",NCAA | 杜克大学 vs 格兰布林大学 | 88-62 | 直播1 | 直播1
 https://hello.ooo0ooo.top/live/3953307.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v407.jpg?v=1794310853091" group-title="NCAA",NCAA | 杜克大学 vs 格兰布林大学 | 70-54 | 直播1 | 原声2
-https://pul-tenm.gkykp.com/live/sd-2-3953307.m3u8?txSecret=51c07f6b29022414973d86f864d1e46e&txTime=6B25EF71
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v407.jpg?v=1794310853091" group-title="NCAA",NCAA | 杜克大学 vs 格兰布林大学 | 88-62 | 直播1 | 原声2
+https://pul-tenm.gkykp.com/live/sd-2-3953307.m3u8?txSecret=d02b0318e02e03842d30464b4ffc42f9&txTime=6B25F2B8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7228570483484b44ad2641ea7a558e3d.png" group-title="NCAA",NCAA | 俄克拉荷马大学 vs 杰克逊州立大学 | 51-30 | 直播2 | 直播2
+https://hello.ooo0ooo.top/live/3952522.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/7228570483484b44ad2641ea7a558e3d.png" group-title="NCAA",NCAA | 俄克拉荷马大学 vs 杰克逊州立大学 | 51-30 | 直播2 | 原声3
+https://pul-tenm.gkykp.com/live/sd-2-3952522.m3u8?txSecret=a3159ebb5a236f130f21c6e519c2099b&txTime=6B25F2B8
