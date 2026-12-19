@@ -1,5 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v348.jpg?v=1794310853091" group-title="NCAA",NCAA | 德克萨斯基督教大学 vs 圣十字学院 | 38-27 | 直播12 | 直播12
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v429.jpg?v=1794310853091" group-title="NBA",NBA | 黄蜂 vs 开拓者 | 0-0 | 直播3 | 直播3
+https://hello.ooo0ooo.top/live/3931838.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v429.jpg?v=1794310853091" group-title="NBA",NBA | 黄蜂 vs 开拓者 | 0-0 | 直播3 | 原声4
+https://pul-tenm.gkykp.com/live/hd-en-2-3931838.m3u8?txSecret=054a40f5216f58af2bcc1f5fbfe254a5&txTime=6B285D79
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v429.jpg?v=1794310853091" group-title="NBA",NBA | 黄蜂 vs 开拓者 | 0-0 | 直播3 | 高清3
+https://hello.ooo0ooo.top/play/3931838.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v348.jpg?v=1794310853091" group-title="NCAA",NCAA | 德克萨斯基督教大学 vs 圣十字学院 | 42-30 | 直播12 | 直播12
 https://hello.ooo0ooo.top/live/3951822.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v416.jpg?v=1794310853091" group-title="瑞士超",瑞士超 | 巴塞尔 vs 苏黎世 | 1-0 | 直播1 | 直播1
 https://hello.ooo0ooo.top/live/4556733.m3u8
@@ -7,37 +13,47 @@ https://hello.ooo0ooo.top/live/4556733.m3u8
 https://pul-tenm.gkykp.com/live/sd-1-4556733.m3u8?txSecret=a5dee9136f0f78acd6b4a1323047972e&txTime=6B2849C9
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v416.jpg?v=1794310853091" group-title="瑞士超",瑞士超 | 巴塞尔 vs 苏黎世 | 1-0 | 直播1 | 高清1
 https://hello.ooo0ooo.top/play/4556733.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v359.jpg?v=1794310853091" group-title="NCAA",NCAA | 休斯顿基督大学 vs 新奥尔良大学 | 64-28 | 直播9 | 直播9
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v368.jpg?v=1794310853091" group-title="NCAA",NCAA | 弗尔曼大学 vs 西卡罗来纳大学 | 76-55 | 直播10 | 直播10
+https://hello.ooo0ooo.top/live/3951564.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v368.jpg?v=1794310853091" group-title="NCAA",NCAA | 弗尔曼大学 vs 西卡罗来纳大学 | 76-55 | 直播10 | 原声6
+https://pul-tenm.gkykp.com/live/sd-2-3951564.m3u8?txSecret=5b05ce118a4a0d03dca25e6bb05927dd&txTime=6B285D79
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/17-v311.jpg?v=1794310853091" group-title="NCAA",NCAA | 北卡阿什维尔分校 vs 摩海德州立大学 | 41-52 | 直播17 | 直播17
+https://hello.ooo0ooo.top/live/3953351.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/17-v311.jpg?v=1794310853091" group-title="NCAA",NCAA | 北卡阿什维尔分校 vs 摩海德州立大学 | 41-52 | 直播17 | 原声13
+https://pul-tenm.gkykp.com/live/sd-2-3953351.m3u8?txSecret=162c0b43815e8952190067cebcfb7ae7&txTime=6B285D79
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v359.jpg?v=1794310853091" group-title="NCAA",NCAA | 休斯顿基督大学 vs 新奥尔良大学 | 73-40 | 直播9 | 直播9
 https://hello.ooo0ooo.top/live/3952482.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v359.jpg?v=1794310853091" group-title="NCAA",NCAA | 休斯顿基督大学 vs 新奥尔良大学 | 64-28 | 直播9 | 原声9
-https://pul-tenm.gkykp.com/live/sd-2-3952482.m3u8?txSecret=39be2195bfe1a44ca6da3278af30d0db&txTime=6B285A31
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v383.jpg?v=1794310853091" group-title="NCAA",NCAA | 路易斯安那拉法叶分校 vs 马歇尔大学 | 56-44 | 直播2 | 直播2
-https://hello.ooo0ooo.top/live/3951485.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v383.jpg?v=1794310853091" group-title="NCAA",NCAA | 路易斯安那拉法叶分校 vs 马歇尔大学 | 56-44 | 直播2 | 原声1
-https://pul-tenm.gkykp.com/live/sd-2-3951485.m3u8?txSecret=60bd1b81ae568bccf27fe7798600ba9e&txTime=6B285A31
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v384.jpg?v=1794310853091" group-title="NCAA",NCAA | 田纳西州立大学 vs 阿拉巴马农工 | 49-33 | 直播8 | 直播8
-https://hello.ooo0ooo.top/live/3952085.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v384.jpg?v=1794310853091" group-title="NCAA",NCAA | 田纳西州立大学 vs 阿拉巴马农工 | 49-33 | 直播8 | 原声8
-https://pul-tenm.gkykp.com/live/sd-2-3952085.m3u8?txSecret=e064d878b596f330c423bf2961209157&txTime=6B285A31
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v359.jpg?v=1794310853091" group-title="NCAA",NCAA | 休斯顿基督大学 vs 新奥尔良大学 | 73-40 | 直播9 | 原声9
+https://pul-tenm.gkykp.com/live/sd-2-3952482.m3u8?txSecret=cf1480927d51b29b1c2d387fe1091329&txTime=6B285D79
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/18-v304.jpg?v=1794310853091" group-title="NCAA",NCAA | 南阿拉巴马 vs 欧道明大学 | 16-31 | 直播18 | 直播18
+https://hello.ooo0ooo.top/live/3953321.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/14-v345.jpg?v=1794310853091" group-title="NCAA",NCAA | 普渡大学 vs 科罗拉多大学 | 3-3 | 直播14 | 直播14
+https://hello.ooo0ooo.top/live/3953220.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/14-v345.jpg?v=1794310853091" group-title="NCAA",NCAA | 普渡大学 vs 科罗拉多大学 | 3-3 | 直播14 | 原声5
+https://pul-tenm.gkykp.com/live/sd-2-3953220.m3u8?txSecret=10f4e22c67c4aa6a14a99841d6b15f32&txTime=6B285D79
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/13-v345.jpg?v=1794310853091" group-title="NCAA",NCAA | 萨姆福德学院 vs 威福德学院 | 38-31 | 直播13 | 直播13
 https://hello.ooo0ooo.top/live/3951910.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v326.jpg?v=1794310853091" group-title="NCAA",NCAA | 得州哥普斯克里斯分校 vs 拉玛尔大学 | 58-46 | 直播16 | 直播16
-https://hello.ooo0ooo.top/live/3953227.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v326.jpg?v=1794310853091" group-title="NCAA",NCAA | 得州哥普斯克里斯分校 vs 拉玛尔大学 | 58-46 | 直播16 | 原声11
-https://pul-tenm.gkykp.com/live/sd-2-3953227.m3u8?txSecret=8fbd08356243a5aff00ca2a79f70cd2f&txTime=6B285A31
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/11-v365.jpg?v=1794310853091" group-title="NCAA",NCAA | 利普斯科姆勃大学 vs 东南密苏里州立大学 | 16-29 | 直播11 | 直播11
-https://hello.ooo0ooo.top/live/3953083.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/11-v365.jpg?v=1794310853091" group-title="NCAA",NCAA | 利普斯科姆勃大学 vs 东南密苏里州立大学 | 16-29 | 直播11 | 原声10
-https://pul-tenm.gkykp.com/live/sd-2-3953083.m3u8?txSecret=10e2853f31a1436c8d24a562cbca608c&txTime=6B285A31
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v368.jpg?v=1794310853091" group-title="NCAA",NCAA | 弗尔曼大学 vs 西卡罗来纳大学 | 69-47 | 直播10 | 直播10
-https://hello.ooo0ooo.top/live/3951564.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v368.jpg?v=1794310853091" group-title="NCAA",NCAA | 弗尔曼大学 vs 西卡罗来纳大学 | 69-47 | 直播10 | 原声6
-https://pul-tenm.gkykp.com/live/sd-2-3951564.m3u8?txSecret=8bb040546e02a71e1a3d0e3c1eca2f43&txTime=6B285A31
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v390.jpg?v=1794310853091" group-title="NCAA",NCAA | 西北州立大学 vs 麦克尼斯州立 | 39-36 | 直播7 | 直播7
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v390.jpg?v=1794310853091" group-title="NCAA",NCAA | 西北州立大学 vs 麦克尼斯州立 | 50-46 | 直播7 | 直播7
 https://hello.ooo0ooo.top/live/3951626.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v390.jpg?v=1794310853091" group-title="NCAA",NCAA | 西北州立大学 vs 麦克尼斯州立 | 39-36 | 直播7 | 原声7
-https://pul-tenm.gkykp.com/live/sd-2-3951626.m3u8?txSecret=3f7677daf1af5284381d18cd78a5ea92&txTime=6B285A31
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/17-v311.jpg?v=1794310853091" group-title="NCAA",NCAA | 北卡阿什维尔分校 vs 摩海德州立大学 | 29-43 | 直播17 | 直播17
-https://hello.ooo0ooo.top/live/3953351.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/17-v311.jpg?v=1794310853091" group-title="NCAA",NCAA | 北卡阿什维尔分校 vs 摩海德州立大学 | 29-43 | 直播17 | 原声13
-https://pul-tenm.gkykp.com/live/sd-2-3953351.m3u8?txSecret=337ec036cce12c2ca3bce6ef2417c2ff&txTime=6B285A31
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v390.jpg?v=1794310853091" group-title="NCAA",NCAA | 西北州立大学 vs 麦克尼斯州立 | 50-46 | 直播7 | 原声7
+https://pul-tenm.gkykp.com/live/sd-2-3951626.m3u8?txSecret=b8ec9ec6596811b1d22480aa7bff9120&txTime=6B285D79
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v384.jpg?v=1794310853091" group-title="NCAA",NCAA | 田纳西州立大学 vs 阿拉巴马农工 | 55-42 | 直播8 | 直播8
+https://hello.ooo0ooo.top/live/3952085.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v384.jpg?v=1794310853091" group-title="NCAA",NCAA | 田纳西州立大学 vs 阿拉巴马农工 | 55-42 | 直播8 | 原声8
+https://pul-tenm.gkykp.com/live/sd-2-3952085.m3u8?txSecret=7654d01276ebe2a619ed0b8347a3de23&txTime=6B285D79
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v383.jpg?v=1794310853091" group-title="NCAA",NCAA | 路易斯安那拉法叶分校 vs 马歇尔大学 | 61-57 | 直播2 | 直播2
+https://hello.ooo0ooo.top/live/3951485.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v383.jpg?v=1794310853091" group-title="NCAA",NCAA | 路易斯安那拉法叶分校 vs 马歇尔大学 | 61-57 | 直播2 | 原声1
+https://pul-tenm.gkykp.com/live/sd-2-3951485.m3u8?txSecret=6e5f801e8563526f05f4eb3b15fcb145&txTime=6B285D79
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/11-v365.jpg?v=1794310853091" group-title="NCAA",NCAA | 利普斯科姆勃大学 vs 东南密苏里州立大学 | 29-46 | 直播11 | 直播11
+https://hello.ooo0ooo.top/live/3953083.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/11-v365.jpg?v=1794310853091" group-title="NCAA",NCAA | 利普斯科姆勃大学 vs 东南密苏里州立大学 | 29-46 | 直播11 | 原声10
+https://pul-tenm.gkykp.com/live/sd-2-3953083.m3u8?txSecret=e3c913857598ba7618defe8493789b7d&txTime=6B285D79
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v328.jpg?v=1794310853091" group-title="NCAA",NCAA | 里奥格兰德河谷大学 vs 史提夫奥斯汀州立大学 | 18-16 | 直播15 | 直播15
+https://hello.ooo0ooo.top/live/3953965.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v328.jpg?v=1794310853091" group-title="NCAA",NCAA | 里奥格兰德河谷大学 vs 史提夫奥斯汀州立大学 | 18-16 | 直播15 | 原声14
+https://pul-tenm.gkykp.com/live/sd-2-3953965.m3u8?txSecret=646f4fee51f626b5c44a66bb0082d43a&txTime=6B285D79
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v326.jpg?v=1794310853091" group-title="NCAA",NCAA | 得州哥普斯克里斯分校 vs 拉玛尔大学 | 63-51 | 直播16 | 直播16
+https://hello.ooo0ooo.top/live/3953227.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v326.jpg?v=1794310853091" group-title="NCAA",NCAA | 得州哥普斯克里斯分校 vs 拉玛尔大学 | 63-51 | 直播16 | 原声11
+https://pul-tenm.gkykp.com/live/sd-2-3953227.m3u8?txSecret=ef1962b95b7d7d7aceeb8cba6f613f50&txTime=6B285D79
