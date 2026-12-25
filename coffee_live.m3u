@@ -1,65 +1,37 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v293.jpg?v=1794310853091" group-title="CBA",CBA | 辽宁 vs 天津 | 109-103 | 直播21 | 直播21
-https://hello.ooo0ooo.top/live/3941209.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v293.jpg?v=1794310853091" group-title="CBA",CBA | 辽宁 vs 天津 | 109-103 | 直播21 | 原声5
-https://pul-tenm.gkykp.com/live/hd-zh-2-3941209.m3u8?txSecret=720aa6208a3d41a03d9fb069f6fa3741&txTime=6B2FC7E8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v293.jpg?v=1794310853091" group-title="CBA",CBA | 辽宁 vs 天津 | 109-103 | 直播21 | 高清21
-https://hello.ooo0ooo.top/play/3941209.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v346.jpg?v=1794310853091" group-title="CBA",CBA | 宁波 vs 江苏 | 104-98 | 直播15 | 直播15
-https://hello.ooo0ooo.top/live/3941211.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v346.jpg?v=1794310853091" group-title="CBA",CBA | 宁波 vs 江苏 | 104-98 | 直播15 | 原声14
-https://pul-tenm.gkykp.com/live/hd-zh-2-3941211.m3u8?txSecret=4873256e99f4d0063721ede3fb1cebca&txTime=6B2FC7E8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v346.jpg?v=1794310853091" group-title="CBA",CBA | 宁波 vs 江苏 | 104-98 | 直播15 | 高清15
-https://hello.ooo0ooo.top/play/3941211.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v412.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 阿布扎比半岛 vs 迪哈夫拉 | 2-0 | 直播2 | 直播2
 https://hello.ooo0ooo.top/live/4656937.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v412.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 阿布扎比半岛 vs 迪哈夫拉 | 2-0 | 直播2 | 原声3
-https://pul-tenm.gkykp.com/live/sd-1-4656937.m3u8?txSecret=ec6a5a4cb7326d459993a093fc4015de&txTime=6B2FC7E8
+https://pul-tenm.gkykp.com/live/sd-1-4656937.m3u8?txSecret=0b806c9b43a590fa0587757d77fabdd5&txTime=6B2FCBA8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v412.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 阿布扎比半岛 vs 迪哈夫拉 | 2-0 | 直播2 | 高清2
 https://hello.ooo0ooo.top/play/4656937.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v445.jpg?v=1794310853091" group-title="越南联",越南联 | 河内公安 vs 北宁 | 5-2 | 直播1 | 直播1
-https://hello.ooo0ooo.top/live/4636649.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v445.jpg?v=1794310853091" group-title="越南联",越南联 | 河内公安 vs 北宁 | 5-2 | 直播1 | 原声23
-https://pul-tenm.gkykp.com/live/sd-1-4636649.m3u8?txSecret=1473f036dd20f8db7619f6cfb0534610&txTime=6B2FC7E8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v445.jpg?v=1794310853091" group-title="越南联",越南联 | 河内公安 vs 北宁 | 5-2 | 直播1 | 高清1
-https://hello.ooo0ooo.top/play/4636649.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/29-v228.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 扎瓦拉 vs 卡尔玛 | 0-0 | 直播29 | 直播29
 https://hello.ooo0ooo.top/live/4626226.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/29-v228.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 扎瓦拉 vs 卡尔玛 | 0-0 | 直播29 | 原声12
-https://pul-tenm.gkykp.com/live/sd-1-4626226.m3u8?txSecret=ff13d0240aba11c8e0cf4dfc8ba693ab&txTime=6B2FC7E8
+https://pul-tenm.gkykp.com/live/sd-1-4626226.m3u8?txSecret=96c1c3ed8662de526697e89fae7401ad&txTime=6B2FCBA8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v445.jpg?v=1794310853091" group-title="越南联",越南联 | 河内公安 vs 北宁 | 5-2 | 直播1 | 直播1
+https://hello.ooo0ooo.top/live/4636649.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v445.jpg?v=1794310853091" group-title="越南联",越南联 | 河内公安 vs 北宁 | 5-2 | 直播1 | 原声23
+https://pul-tenm.gkykp.com/live/sd-1-4636649.m3u8?txSecret=ca16e798df19db2742cfaa4f51e208d9&txTime=6B2FCBA8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v445.jpg?v=1794310853091" group-title="越南联",越南联 | 河内公安 vs 北宁 | 5-2 | 直播1 | 高清1
+https://hello.ooo0ooo.top/play/4636649.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/28-v241.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 沙马尔 vs 巴格达石油 | 0-1 | 直播28 | 直播28
 https://hello.ooo0ooo.top/live/4626227.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/28-v241.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 沙马尔 vs 巴格达石油 | 0-1 | 直播28 | 原声25
-https://pul-tenm.gkykp.com/live/sd-1-4626227.m3u8?txSecret=0b39bbde1a7a318f768fd10b3e2c71b5&txTime=6B2FC7E8
+https://pul-tenm.gkykp.com/live/sd-1-4626227.m3u8?txSecret=8a9bdb5e684daf5f45beee533182a264&txTime=6B2FCBA8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v392.jpg?v=1794310853091" group-title="阿联酋甲",阿联酋甲 | 酋长 vs 迪巴阿尔胡桑 | 1-2 | 直播10 | 直播10
 https://hello.ooo0ooo.top/live/4657802.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v392.jpg?v=1794310853091" group-title="阿联酋甲",阿联酋甲 | 酋长 vs 迪巴阿尔胡桑 | 1-2 | 直播10 | 原声26
-https://pul-tenm.gkykp.com/live/sd-1-4657802.m3u8?txSecret=3f8c28b41cecc9bc539e9e6306d6cb2a&txTime=6B2FC861
+https://pul-tenm.gkykp.com/live/sd-1-4657802.m3u8?txSecret=cbaa31d58f7877c26a9beb0748edbdeb&txTime=6B2FCBA8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v392.jpg?v=1794310853091" group-title="阿联酋甲",阿联酋甲 | 酋长 vs 迪巴阿尔胡桑 | 1-2 | 直播10 | 高清10
 https://hello.ooo0ooo.top/play/4657802.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/26-v252.jpg?v=1794310853091" group-title="以杯",以杯 | 耶路撒冷工人 vs 海法工人 | 2-1 | 直播26 | 直播26
-https://hello.ooo0ooo.top/live/4673674.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/26-v252.jpg?v=1794310853091" group-title="以杯",以杯 | 耶路撒冷工人 vs 海法工人 | 2-1 | 直播26 | 原声20
-https://pul-tenm.gkykp.com/live/sd-1-4673674.m3u8?txSecret=710847356eb758cfc3fdc2673b6b7bb3&txTime=6B2FC861
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/26-v252.jpg?v=1794310853091" group-title="以杯",以杯 | 耶路撒冷工人 vs 海法工人 | 2-1 | 直播26 | 高清26
-https://hello.ooo0ooo.top/play/4673674.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v417.jpg?v=1794310853091" group-title="约超联",约超联 | 连姆沙 vs 安曼团结 | 0-0 | 直播7 | 直播7
 https://hello.ooo0ooo.top/live/4674165.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v417.jpg?v=1794310853091" group-title="约超联",约超联 | 连姆沙 vs 安曼团结 | 0-0 | 直播7 | 原声4
-https://pul-tenm.gkykp.com/live/sd-1-4674165.m3u8?txSecret=d22dc90e12b0a869d781ecd9b2393cbd&txTime=6B2FC861
+https://pul-tenm.gkykp.com/live/sd-1-4674165.m3u8?txSecret=2adb87ce496b1fdde60bbc67c5550147&txTime=6B2FCBA8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/31-v222.jpg?v=1794310853091" group-title="阿联酋甲",阿联酋甲 | 阿拉比 vs 福特维尔图斯 | 2-1 | 直播31 | 直播31
 https://hello.ooo0ooo.top/live/4657803.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/31-v222.jpg?v=1794310853091" group-title="阿联酋甲",阿联酋甲 | 阿拉比 vs 福特维尔图斯 | 2-1 | 直播31 | 原声27
-https://pul-tenm.gkykp.com/live/sd-1-4657803.m3u8?txSecret=ca06b731e68639e2a20779ae795acc69&txTime=6B2FC7E8
+https://pul-tenm.gkykp.com/live/sd-1-4657803.m3u8?txSecret=e160743a240371016f927b9c44b1b405&txTime=6B2FCBA8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/31-v222.jpg?v=1794310853091" group-title="阿联酋甲",阿联酋甲 | 阿拉比 vs 福特维尔图斯 | 2-1 | 直播31 | 高清31
 https://hello.ooo0ooo.top/play/4657803.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/227-v283.jpg?v=1794310853091" group-title="越南联",越南联 | 河内公安 vs 北宁 | 5-2 | 原声23 | 原声23
-https://pul-tenm.gkykp.com/live/sd-1-4636649.m3u8?txSecret=0be72a6e8c09e8c367a12b8c1d65c418&txTime=6B2FC861
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/216-v451.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 扎瓦拉 vs 卡尔玛 | 0-0 | 原声12 | 原声12
-https://pul-tenm.gkykp.com/live/sd-1-4626226.m3u8?txSecret=5a126bd1e42ad485bd0f9a1a1150edf9&txTime=6B2FC861
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/229-v271.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 沙马尔 vs 巴格达石油 | 0-1 | 原声25 | 原声25
-https://pul-tenm.gkykp.com/live/sd-1-4626227.m3u8?txSecret=30066b0d3173650d271941b5ca3c3805&txTime=6B2FC861
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/231-v248.jpg?v=1794310853091" group-title="阿联酋甲",阿联酋甲 | 阿拉比 vs 福特维尔图斯 | 2-1 | 原声27 | 原声27
-https://pul-tenm.gkykp.com/live/sd-1-4657803.m3u8?txSecret=78a3d243bcc579aa460d89542b6e5c31&txTime=6B2FC861
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/207-v584.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 阿布扎比半岛 vs 迪哈夫拉 | 2-0 | 原声3 | 原声3
-https://pul-tenm.gkykp.com/live/sd-1-4656937.m3u8?txSecret=b8ee84fbc6798f6da51c2d99a9b3dfe6&txTime=6B2FC861
