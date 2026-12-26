@@ -1,7 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v447.jpg?v=1794310853091" group-title="NBA",NBA | 森林狼 vs 雷霆 | 92-103 | 直播1 | 直播1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v447.jpg?v=1794310853091" group-title="NBA",NBA | 森林狼 vs 雷霆 | 104-112 | 直播1 | 直播1
 https://hello.ooo0ooo.top/live/3931245.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v447.jpg?v=1794310853091" group-title="NBA",NBA | 森林狼 vs 雷霆 | 92-103 | 直播1 | 原声1
-https://pul-tenm.gkykp.com/live/hd-en-2-3931245.m3u8?txSecret=c49a0f40475fed14ea1368ce72af4596&txTime=6B308278
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v447.jpg?v=1794310853091" group-title="NBA",NBA | 森林狼 vs 雷霆 | 92-103 | 直播1 | 高清1
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v447.jpg?v=1794310853091" group-title="NBA",NBA | 森林狼 vs 雷霆 | 104-112 | 直播1 | 原声1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931245.m3u8?txSecret=adcd3ae426f938923b2b63910daee3a6&txTime=6B308638
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v447.jpg?v=1794310853091" group-title="NBA",NBA | 森林狼 vs 雷霆 | 104-112 | 直播1 | 高清1
 https://hello.ooo0ooo.top/play/3931245.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v459.jpg?v=1794310853091" group-title="NBA",NBA | 勇士 vs 掘金 | 0-0 | 直播3 | 直播3
+https://hello.ooo0ooo.top/live/3931242.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v459.jpg?v=1794310853091" group-title="NBA",NBA | 勇士 vs 掘金 | 0-0 | 直播3 | 原声2
+https://pul-tenm.gkykp.com/live/hd-en-2-3931242.m3u8?txSecret=73e36cb16a72c34bb56810d26d6213fa&txTime=6B308638
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v459.jpg?v=1794310853091" group-title="NBA",NBA | 勇士 vs 掘金 | 0-0 | 直播3 | 高清3
+https://hello.ooo0ooo.top/play/3931242.m3u8
