@@ -1,55 +1,59 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v423.jpg?v=1794310853091" group-title="英超",英超 | 水晶宫 vs 阿森纳 | 0-0 | 直播2 | 直播2
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v423.jpg?v=1794310853091" group-title="英超",英超 | 水晶宫 vs 阿森纳 | 0-1 | 直播2 | 直播2
 https://hello.ooo0ooo.top/live/4558701.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v423.jpg?v=1794310853091" group-title="英超",英超 | 水晶宫 vs 阿森纳 | 0-0 | 直播2 | 原声11
-https://pul-tenm.gkykp.com/live/hd-en-1-4558701.m3u8?txSecret=7fc10909a213ba5ff8eb81eea682656d&txTime=6B32C308
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v423.jpg?v=1794310853091" group-title="英超",英超 | 水晶宫 vs 阿森纳 | 0-0 | 直播2 | 高清2
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v423.jpg?v=1794310853091" group-title="英超",英超 | 水晶宫 vs 阿森纳 | 0-1 | 直播2 | 原声11
+https://pul-tenm.gkykp.com/live/hd-en-1-4558701.m3u8?txSecret=fa3e27ee3c61b698343ab008ee80cbc8&txTime=6B32C650
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v423.jpg?v=1794310853091" group-title="英超",英超 | 水晶宫 vs 阿森纳 | 0-1 | 直播2 | 高清2
 https://hello.ooo0ooo.top/play/4558701.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v413.jpg?v=1794310853091" group-title="葡甲",葡甲 | 法鲁人 vs 波尔蒂芒人 | 0-0 | 直播4 | 直播4
+https://hello.ooo0ooo.top/live/4577986.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v413.jpg?v=1794310853091" group-title="葡甲",葡甲 | 法鲁人 vs 波尔蒂芒人 | 0-0 | 直播4 | 原声7
+https://pul-tenm.gkykp.com/live/sd-1-4577986.m3u8?txSecret=912f86eb0959a11c739bca515c5258e1&txTime=6B32C650
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v392.jpg?v=1794310853091" group-title="NBA",NBA | 火箭 vs 雷霆 | 0-0 | 直播9 | 直播9
+https://hello.ooo0ooo.top/live/3931888.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v392.jpg?v=1794310853091" group-title="NBA",NBA | 火箭 vs 雷霆 | 0-0 | 直播9 | 原声8
+https://pul-tenm.gkykp.com/live/hd-en-2-3931888.m3u8?txSecret=8dd41085dd68f135617304046630f1a3&txTime=6B32C650
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v392.jpg?v=1794310853091" group-title="NBA",NBA | 火箭 vs 雷霆 | 0-0 | 直播9 | 高清9
+https://hello.ooo0ooo.top/play/3931888.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v451.jpg?v=1794310853091" group-title="牙买超",牙买超 | 查珀尔顿 vs 蒂沃利加登斯 | 1-0 | 直播5 | 直播5
 https://hello.ooo0ooo.top/live/4683567.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v451.jpg?v=1794310853091" group-title="牙买超",牙买超 | 查珀尔顿 vs 蒂沃利加登斯 | 1-0 | 直播5 | 原声6
-https://pul-tenm.gkykp.com/live/sd-1-4683567.m3u8?txSecret=ef75b4ba539c343eaae9d37cbf7f441b&txTime=6B32C308
+https://pul-tenm.gkykp.com/live/sd-1-4683567.m3u8?txSecret=90bcb3b338fcc26cea27a489adb643a6&txTime=6B32C650
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v451.jpg?v=1794310853091" group-title="牙买超",牙买超 | 查珀尔顿 vs 蒂沃利加登斯 | 1-0 | 直播5 | 高清5
 https://hello.ooo0ooo.top/play/4683567.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v353.jpg?v=1794310853091" group-title="意乙",意乙 | 桑普多利亚 vs 维罗纳 | 2-3 | 直播15 | 直播15
-https://hello.ooo0ooo.top/live/4594780.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v353.jpg?v=1794310853091" group-title="意乙",意乙 | 桑普多利亚 vs 维罗纳 | 2-3 | 直播15 | 原声1
-https://pul-tenm.gkykp.com/live/sd-1-4594780.m3u8?txSecret=3b85b5e4b9e2f69c06cb1fde55240423&txTime=6B32C308
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v353.jpg?v=1794310853091" group-title="意乙",意乙 | 桑普多利亚 vs 维罗纳 | 2-3 | 直播15 | 高清15
-https://hello.ooo0ooo.top/play/4594780.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v426.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 米纳斯 vs 弗拉门戈 | 18-28 | 直播7 | 直播7
+https://hello.ooo0ooo.top/live/3939619.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/19-v313.jpg?v=1794310853091" group-title="波篮甲",波篮甲 | 阿迪高 vs 华斯基 | 61-68 | 直播19 | 直播19
+https://hello.ooo0ooo.top/live/3928474.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/19-v313.jpg?v=1794310853091" group-title="波篮甲",波篮甲 | 阿迪高 vs 华斯基 | 61-68 | 直播19 | 原声16
+https://pul-tenm.gkykp.com/live/sd-2-3928474.m3u8?txSecret=06b4b80fcfeea1a2e2f06487607f0ea4&txTime=6B32C650
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v300.jpg?v=1794310853091" group-title="牙买超",牙买超 | 瑰宝海滩 vs 金斯敦水房 | 0-0 | 直播21 | 直播21
 https://hello.ooo0ooo.top/live/4683571.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v300.jpg?v=1794310853091" group-title="牙买超",牙买超 | 瑰宝海滩 vs 金斯敦水房 | 0-0 | 直播21 | 原声21
-https://pul-tenm.gkykp.com/live/sd-1-4683571.m3u8?txSecret=ba065901c3305b32d0eb5b7531767159&txTime=6B32C308
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v420.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 摩日达斯克鲁济斯 vs 帕图 | 23-16 | 直播8 | 直播8
+https://pul-tenm.gkykp.com/live/sd-1-4683571.m3u8?txSecret=675bafbf90f002016416ba53ad36e6b5&txTime=6B32C650
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v420.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 摩日达斯克鲁济斯 vs 帕图 | 27-22 | 直播8 | 直播8
 https://hello.ooo0ooo.top/live/3939630.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v420.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 摩日达斯克鲁济斯 vs 帕图 | 23-16 | 直播8 | 原声19
-https://pul-tenm.gkykp.com/live/sd-2-3939630.m3u8?txSecret=28a04c3b4b2c18f3fad4edf8c4f9ceeb&txTime=6B32C308
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v426.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 米纳斯 vs 弗拉门戈 | 9-13 | 直播7 | 直播7
-https://hello.ooo0ooo.top/live/3939619.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v467.jpg?v=1794310853091" group-title="摩洛超",摩洛超 | DHJ哈斯沙尼亚 vs 勒内森斯 | 0-0 | 直播3 | 直播3
-https://hello.ooo0ooo.top/live/4632916.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v467.jpg?v=1794310853091" group-title="摩洛超",摩洛超 | DHJ哈斯沙尼亚 vs 勒内森斯 | 0-0 | 直播3 | 原声5
-https://pul-tenm.gkykp.com/live/sd-1-4632916.m3u8?txSecret=dca81e38e03182ec0e1d998374800761&txTime=6B32C308
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v467.jpg?v=1794310853091" group-title="摩洛超",摩洛超 | DHJ哈斯沙尼亚 vs 勒内森斯 | 0-0 | 直播3 | 高清3
-https://hello.ooo0ooo.top/play/4632916.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/22-v293.jpg?v=1794310853091" group-title="牙买超",牙买超 | 胡曼伯狮子 vs 波特莫尔联 | 0-0 | 直播22 | 直播22
-https://hello.ooo0ooo.top/live/4683568.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/22-v293.jpg?v=1794310853091" group-title="牙买超",牙买超 | 胡曼伯狮子 vs 波特莫尔联 | 0-0 | 直播22 | 原声22
-https://pul-tenm.gkykp.com/live/sd-1-4683568.m3u8?txSecret=0adf6844ba72f7c3a83d326c42a17881&txTime=6B32C308
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v420.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 摩日达斯克鲁济斯 vs 帕图 | 27-22 | 直播8 | 原声19
+https://pul-tenm.gkykp.com/live/sd-2-3939630.m3u8?txSecret=00213aee625bfdaba79d2cf2ef64bad0&txTime=6B32C650
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v351.jpg?v=1794310853091" group-title="牙买超",牙买超 | 普莱森特法山 vs 敦伯霍登 | 0-0 | 直播16 | 直播16
 https://hello.ooo0ooo.top/live/4683570.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v351.jpg?v=1794310853091" group-title="牙买超",牙买超 | 普莱森特法山 vs 敦伯霍登 | 0-0 | 直播16 | 原声20
-https://pul-tenm.gkykp.com/live/sd-1-4683570.m3u8?txSecret=955b1a77dec22b6365f7fba7f483f11b&txTime=6B32C308
+https://pul-tenm.gkykp.com/live/sd-1-4683570.m3u8?txSecret=5ec526ab98afe8c6d8a2852ee821a872&txTime=6B32C650
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v351.jpg?v=1794310853091" group-title="牙买超",牙买超 | 普莱森特法山 vs 敦伯霍登 | 0-0 | 直播16 | 高清16
 https://hello.ooo0ooo.top/play/4683570.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/19-v313.jpg?v=1794310853091" group-title="波篮甲",波篮甲 | 阿迪高 vs 华斯基 | 52-50 | 直播19 | 直播19
-https://hello.ooo0ooo.top/live/3928474.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/19-v313.jpg?v=1794310853091" group-title="波篮甲",波篮甲 | 阿迪高 vs 华斯基 | 52-50 | 直播19 | 原声16
-https://pul-tenm.gkykp.com/live/sd-2-3928474.m3u8?txSecret=68ac62cfefb07cce5f6f5ef4101e3c26&txTime=6B32C308
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v426.jpg?v=1794310853091" group-title="西篮甲",西篮甲 | 巴塞罗那 vs 皇家马德里 | 19-22 | 直播6 | 直播6
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v426.jpg?v=1794310853091" group-title="西篮甲",西篮甲 | 巴塞罗那 vs 皇家马德里 | 31-29 | 直播6 | 直播6
 https://hello.ooo0ooo.top/live/3932889.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v426.jpg?v=1794310853091" group-title="西篮甲",西篮甲 | 巴塞罗那 vs 皇家马德里 | 19-22 | 直播6 | 原声17
-https://pul-tenm.gkykp.com/live/sd-2-3932889.m3u8?txSecret=3b83a8d60aa14d8128eb9793f7a44ef9&txTime=6B32C308
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v426.jpg?v=1794310853091" group-title="西篮甲",西篮甲 | 巴塞罗那 vs 皇家马德里 | 19-22 | 直播6 | 高清6
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v426.jpg?v=1794310853091" group-title="西篮甲",西篮甲 | 巴塞罗那 vs 皇家马德里 | 31-29 | 直播6 | 原声17
+https://pul-tenm.gkykp.com/live/sd-2-3932889.m3u8?txSecret=cc6336c0a3a51ed99e24151b51ce48ee&txTime=6B32C650
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v426.jpg?v=1794310853091" group-title="西篮甲",西篮甲 | 巴塞罗那 vs 皇家马德里 | 31-29 | 直播6 | 高清6
 https://hello.ooo0ooo.top/play/3932889.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v467.jpg?v=1794310853091" group-title="摩洛超",摩洛超 | DHJ哈斯沙尼亚 vs 勒内森斯 | 0-0 | 直播3 | 直播3
+https://hello.ooo0ooo.top/live/4632916.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v467.jpg?v=1794310853091" group-title="摩洛超",摩洛超 | DHJ哈斯沙尼亚 vs 勒内森斯 | 0-0 | 直播3 | 原声5
+https://pul-tenm.gkykp.com/live/sd-1-4632916.m3u8?txSecret=e0c11562a5b794fdd28b5414ef95cc15&txTime=6B32C650
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v467.jpg?v=1794310853091" group-title="摩洛超",摩洛超 | DHJ哈斯沙尼亚 vs 勒内森斯 | 0-0 | 直播3 | 高清3
+https://hello.ooo0ooo.top/play/4632916.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/22-v293.jpg?v=1794310853091" group-title="牙买超",牙买超 | 胡曼伯狮子 vs 波特莫尔联 | 0-2 | 直播22 | 直播22
+https://hello.ooo0ooo.top/live/4683568.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/22-v293.jpg?v=1794310853091" group-title="牙买超",牙买超 | 胡曼伯狮子 vs 波特莫尔联 | 0-2 | 直播22 | 原声22
+https://pul-tenm.gkykp.com/live/sd-1-4683568.m3u8?txSecret=803589038c58e5af450dcc45bd6f655e&txTime=6B32C650
