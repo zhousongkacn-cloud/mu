@@ -1,21 +1,39 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v454.jpg?v=1794310853091" group-title="澳超",澳超 | 阿德莱德联 vs 中央海岸水手 | 3-0 | 直播1 | 直播1
-https://hello.ooo0ooo.top/live/4590478.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v454.jpg?v=1794310853091" group-title="澳超",澳超 | 阿德莱德联 vs 中央海岸水手 | 3-0 | 直播1 | 原声3
-https://pul-tenm.gkykp.com/live/sd-1-4590478.m3u8?txSecret=21159766d9b740bce7777ec0bdc3e920&txTime=6B323D70
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v454.jpg?v=1794310853091" group-title="澳超",澳超 | 阿德莱德联 vs 中央海岸水手 | 3-0 | 直播1 | 高清1
-https://hello.ooo0ooo.top/play/4590478.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v411.jpg?v=1794310853091" group-title="印尼甲",印尼甲 | 巴杨卡拉泗水联 vs 佩斯克谏义里 | 1-0 | 直播4 | 直播4
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v411.jpg?v=1794310853091" group-title="印尼甲",印尼甲 | 巴杨卡拉泗水联 vs 佩斯克谏义里 | 2-0 | 直播4 | 直播4
 https://hello.ooo0ooo.top/live/4614487.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v411.jpg?v=1794310853091" group-title="印尼甲",印尼甲 | 巴杨卡拉泗水联 vs 佩斯克谏义里 | 1-0 | 直播4 | 原声1
-https://pul-tenm.gkykp.com/live/sd-1-4614487.m3u8?txSecret=c7cceb4d83fc79fd26f32d4f02f04d90&txTime=6B323D70
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v411.jpg?v=1794310853091" group-title="印尼甲",印尼甲 | 巴杨卡拉泗水联 vs 佩斯克谏义里 | 1-0 | 直播4 | 高清4
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v411.jpg?v=1794310853091" group-title="印尼甲",印尼甲 | 巴杨卡拉泗水联 vs 佩斯克谏义里 | 2-0 | 直播4 | 原声1
+https://pul-tenm.gkykp.com/live/sd-1-4614487.m3u8?txSecret=b9323b6f997a3caad3a88d13a6eb0168&txTime=6B3240B8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v411.jpg?v=1794310853091" group-title="印尼甲",印尼甲 | 巴杨卡拉泗水联 vs 佩斯克谏义里 | 2-0 | 直播4 | 高清4
 https://hello.ooo0ooo.top/play/4614487.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v349.jpg?v=1794310853091" group-title="俄篮超",俄篮超 | 伊泽夫斯克 vs 莫斯科中央陆军B队 | 33-19 | 直播16 | 直播16
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v449.jpg?v=1794310853091" group-title="葡甲",葡甲 | 查维斯 vs 托伦斯 | 0-0 | 直播5 | 直播5
+https://hello.ooo0ooo.top/live/4577981.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v449.jpg?v=1794310853091" group-title="葡甲",葡甲 | 查维斯 vs 托伦斯 | 0-0 | 直播5 | 原声9
+https://pul-tenm.gkykp.com/live/sd-1-4577981.m3u8?txSecret=67b5ee5dddb6588fe410216a3e1357eb&txTime=6B3240B8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/23-v292.jpg?v=1794310853091" group-title="西篮甲",西篮甲 | 尤文图特 vs 曼雷萨 | 0-0 | 直播23 | 直播23
+https://hello.ooo0ooo.top/live/3932763.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v465.jpg?v=1794310853091" group-title="泰超",泰超 | 拉查武里 vs 拉西萨莱联 | 0-0 | 直播3 | 直播3
+https://hello.ooo0ooo.top/live/4591842.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v465.jpg?v=1794310853091" group-title="泰超",泰超 | 拉查武里 vs 拉西萨莱联 | 0-0 | 直播3 | 原声8
+https://pul-tenm.gkykp.com/live/sd-1-4591842.m3u8?txSecret=0c01ba991af57ec38d0251e15ee048a7&txTime=6B3240B8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v421.jpg?v=1794310853091" group-title="泰超",泰超 | 春武里 vs 素可泰 | 0-0 | 直播2 | 直播2
+https://hello.ooo0ooo.top/live/4591841.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v421.jpg?v=1794310853091" group-title="泰超",泰超 | 春武里 vs 素可泰 | 0-0 | 直播2 | 原声7
+https://pul-tenm.gkykp.com/live/sd-1-4591841.m3u8?txSecret=cb144fc5d29e4aa8311841fc429d84cb&txTime=6B3240B8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v349.jpg?v=1794310853091" group-title="俄篮超",俄篮超 | 伊泽夫斯克 vs 莫斯科中央陆军B队 | 39-24 | 直播16 | 直播16
 https://hello.ooo0ooo.top/live/3939704.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v349.jpg?v=1794310853091" group-title="俄篮超",俄篮超 | 伊泽夫斯克 vs 莫斯科中央陆军B队 | 33-19 | 直播16 | 原声6
-https://pul-tenm.gkykp.com/live/sd-2-3939704.m3u8?txSecret=e8ea0a31c6fd214cc997615e6b16c47f&txTime=6B323D70
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v351.jpg?v=1794310853091" group-title="俄篮超",俄篮超 | 新西伯利亚 vs 乌法 | 47-51 | 直播15 | 直播15
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v349.jpg?v=1794310853091" group-title="俄篮超",俄篮超 | 伊泽夫斯克 vs 莫斯科中央陆军B队 | 39-24 | 直播16 | 原声6
+https://pul-tenm.gkykp.com/live/sd-2-3939704.m3u8?txSecret=22e79eedb20b9d1e508404aaf8c15425&txTime=6B3240B8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v351.jpg?v=1794310853091" group-title="俄篮超",俄篮超 | 新西伯利亚 vs 乌法 | 47-53 | 直播15 | 直播15
 https://hello.ooo0ooo.top/live/3939628.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v351.jpg?v=1794310853091" group-title="俄篮超",俄篮超 | 新西伯利亚 vs 乌法 | 47-51 | 直播15 | 原声5
-https://pul-tenm.gkykp.com/live/sd-2-3939628.m3u8?txSecret=b6a72cba5d0ea5a1b7c3071c2e428b7a&txTime=6B323D70
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v351.jpg?v=1794310853091" group-title="俄篮超",俄篮超 | 新西伯利亚 vs 乌法 | 47-53 | 直播15 | 原声5
+https://pul-tenm.gkykp.com/live/sd-2-3939628.m3u8?txSecret=a7d1aa7a2bdd3f6f239063c28f962275&txTime=6B3240B8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v298.jpg?v=1794310853091" group-title="菲州长杯",菲州长杯 | 公路勇士 vs 菲律宾电信TNT | 0-0 | 直播21 | 直播21
+https://hello.ooo0ooo.top/live/4010494.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/24-v289.jpg?v=1794310853091" group-title="西篮甲",西篮甲 | 巴斯克尼亚 vs 卢戈 | 0-0 | 直播24 | 直播24
+https://hello.ooo0ooo.top/live/3933040.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/24-v289.jpg?v=1794310853091" group-title="西篮甲",西篮甲 | 巴斯克尼亚 vs 卢戈 | 0-0 | 直播24 | 原声13
+https://pul-tenm.gkykp.com/live/sd-2-3933040.m3u8?txSecret=f939e0fb4de14fa4258acbd984ed7e77&txTime=6B3240B8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/22-v291.jpg?v=1794310853091" group-title="俄篮超",俄篮超 | 希姆基 vs 布良斯克杰斯纳 | 0-0 | 直播22 | 直播22
+https://hello.ooo0ooo.top/live/3939638.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/22-v291.jpg?v=1794310853091" group-title="俄篮超",俄篮超 | 希姆基 vs 布良斯克杰斯纳 | 0-0 | 直播22 | 原声11
+https://pul-tenm.gkykp.com/live/sd-2-3939638.m3u8?txSecret=01d5b32bbc6450f13caa243226fe7a1a&txTime=6B3240B8
