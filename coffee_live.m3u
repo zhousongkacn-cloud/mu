@@ -1,7 +1,19 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/208-v635.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 克鲁塞罗 vs 弗拉门戈 | 30-35 | 原声4 | 原声4
-https://pul-tenm.gkykp.com/live/sd-2-3939789.m3u8?txSecret=4aeca39113c8a203a13f8332e36b919b&txTime=6B358CF0
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/209-v596.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 科林蒂安 vs 卡西亚斯 | 0-0 | 原声5 | 原声5
-https://pul-tenm.gkykp.com/live/sd-2-3939569.m3u8?txSecret=efcc3fb46e2acf90a503d07f024f68c7&txTime=6B358CF0
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/205-v666.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 米纳斯 vs 博塔弗戈 | 42-29 | 原声1 | 原声1
-https://pul-tenm.gkykp.com/live/sd-2-3939749.m3u8?txSecret=bf48bde9b1214f338c3b868117face78&txTime=6B358CF0
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/213-v518.jpg?v=1794310853091" group-title="NCAA",NCAA | 辛辛那提大学 vs 贝桑库克曼大学 | 54-33 | 原声9 | 原声9
+https://pul-tenm.gkykp.com/live/sd-2-3953439.m3u8?txSecret=b7cfa722f9ef568500cf4687e74cb5b4&txTime=6B359038
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/215-v489.jpg?v=1794310853091" group-title="NCAA",NCAA | 布朗大学 vs 缅因大学 | 13-8 | 原声11 | 原声11
+https://pul-tenm.gkykp.com/live/sd-2-3952318.m3u8?txSecret=dfd4c29411756bb2e868b4a6cd61aa55&txTime=6B359038
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/214-v477.jpg?v=1794310853091" group-title="NCAA",NCAA | 南卡罗莱纳大学 vs 南卡罗来纳州立大学 | 15-13 | 原声10 | 原声10
+https://pul-tenm.gkykp.com/live/sd-2-3952580.m3u8?txSecret=49797bd5a598c8e358aabe4b14902971&txTime=6B359038
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/209-v596.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 科林蒂安 vs 卡西亚斯 | 18-19 | 原声5 | 原声5
+https://pul-tenm.gkykp.com/live/sd-2-3939569.m3u8?txSecret=646bdc66d49f4e71a73cffc7389f1134&txTime=6B359038
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/208-v635.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 克鲁塞罗 vs 弗拉门戈 | 34-44 | 原声4 | 原声4
+https://pul-tenm.gkykp.com/live/sd-2-3939789.m3u8?txSecret=c0648d09ec7aab5acd36e8df47c51665&txTime=6B359038
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/211-v562.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 摩日达斯克鲁济斯 vs 巴西利亚 | 31-14 | 原声7 | 原声7
+https://pul-tenm.gkykp.com/live/sd-2-3939735.m3u8?txSecret=ff88d91444b14a97c0397ad0eb4b77a9&txTime=6B359038
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/205-v666.jpg?v=1794310853091" group-title="巴西甲",巴西甲 | 米纳斯 vs 博塔弗戈 | 51-37 | 原声1 | 原声1
+https://pul-tenm.gkykp.com/live/sd-2-3939749.m3u8?txSecret=c440f70337a89e9ad7ecef7d59f392cf&txTime=6B359038
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/221-v377.jpg?v=1794310853091" group-title="NCAA",NCAA | 佛罗里达州立大学 vs 雪城大学 | 6-9 | 原声17 | 原声17
+https://pul-tenm.gkykp.com/live/sd-2-3952183.m3u8?txSecret=747eb554990a1479107553bca0c1eb34&txTime=6B359038
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/220-v386.jpg?v=1794310853091" group-title="NCAA",NCAA | 佛罗里达大学 vs 长岛大学 | 20-11 | 原声16 | 原声16
+https://pul-tenm.gkykp.com/live/sd-2-3951765.m3u8?txSecret=ba61f6433b8b97744c5a29a9bce9b6eb&txTime=6B359038
