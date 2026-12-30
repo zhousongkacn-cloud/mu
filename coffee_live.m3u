@@ -1,43 +1,31 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v389.jpg?v=1794310853091" group-title="CBA",CBA | 山西 vs 北控 | 117-107 | 直播12 | 直播12
-https://hello.ooo0ooo.top/live/3941235.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v389.jpg?v=1794310853091" group-title="CBA",CBA | 山西 vs 北控 | 117-107 | 直播12 | 原声24
-https://pul-tenm.gkykp.com/live/hd-zh-2-3941235.m3u8?txSecret=e5fd378c9939f9afabf740a795360693&txTime=6B366328
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v389.jpg?v=1794310853091" group-title="CBA",CBA | 山西 vs 北控 | 117-107 | 直播12 | 高清12
-https://hello.ooo0ooo.top/play/3941235.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v428.jpg?v=1794310853091" group-title="沙特甲",沙特甲 | 萨克尔 vs 哈哲尔 | 2-1 | 直播4 | 直播4
-https://hello.ooo0ooo.top/live/4602110.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v428.jpg?v=1794310853091" group-title="沙特甲",沙特甲 | 萨克尔 vs 哈哲尔 | 2-1 | 直播4 | 原声30
-https://pul-tenm.gkykp.com/live/sd-1-4602110.m3u8?txSecret=5190c1d74c009b739a8f8b3d505e8e46&txTime=6B366328
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v428.jpg?v=1794310853091" group-title="沙特甲",沙特甲 | 萨克尔 vs 哈哲尔 | 2-1 | 直播4 | 高清4
-https://hello.ooo0ooo.top/play/4602110.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v435.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 迪拜青年国民 vs 卡尔巴联盟 | 1-2 | 直播2 | 直播2
+https://hello.ooo0ooo.top/live/4656902.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v435.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 迪拜青年国民 vs 卡尔巴联盟 | 1-2 | 直播2 | 原声7
+https://pul-tenm.gkykp.com/live/sd-1-4656902.m3u8?txSecret=e5797aba28604f4d61a206f953b52433&txTime=6B366670
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v435.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 迪拜青年国民 vs 卡尔巴联盟 | 1-2 | 直播2 | 高清2
+https://hello.ooo0ooo.top/play/4656902.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/31-v230.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 阿布扎比统一 vs 迪拜哈塔 | 2-0 | 直播31 | 直播31
 https://hello.ooo0ooo.top/live/4656903.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/31-v230.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 阿布扎比统一 vs 迪拜哈塔 | 2-0 | 直播31 | 原声6
-https://pul-tenm.gkykp.com/live/sd-1-4656903.m3u8?txSecret=0de9151993640a80aaf2d3592917e4c4&txTime=6B366328
+https://pul-tenm.gkykp.com/live/sd-1-4656903.m3u8?txSecret=d686673ed7cc4616a0c9e8d2f28bc098&txTime=6B366670
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/31-v230.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 阿布扎比统一 vs 迪拜哈塔 | 2-0 | 直播31 | 高清31
 https://hello.ooo0ooo.top/play/4656903.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v435.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 迪拜青年国民 vs 卡尔巴联盟 | 1-1 | 直播2 | 直播2
-https://hello.ooo0ooo.top/live/4656902.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v435.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 迪拜青年国民 vs 卡尔巴联盟 | 1-1 | 直播2 | 原声7
-https://pul-tenm.gkykp.com/live/sd-1-4656902.m3u8?txSecret=54762d7e57ba19eb1e13e606fa27d83b&txTime=6B366328
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v435.jpg?v=1794310853091" group-title="阿联酋超",阿联酋超 | 迪拜青年国民 vs 卡尔巴联盟 | 1-1 | 直播2 | 高清2
-https://hello.ooo0ooo.top/play/4656902.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/30-v243.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 巴格达石油 vs 扎瓦拉 | 1-1 | 直播30 | 直播30
 https://hello.ooo0ooo.top/live/4626235.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/30-v243.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 巴格达石油 vs 扎瓦拉 | 1-1 | 直播30 | 原声13
-https://pul-tenm.gkykp.com/live/sd-1-4626235.m3u8?txSecret=04315477e2ab38fcc23ed4b9dbcb67df&txTime=6B366328
+https://pul-tenm.gkykp.com/live/sd-1-4626235.m3u8?txSecret=518b4f61ed0ab9b8168244dafdfe9900&txTime=6B366670
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/28-v250.jpg?v=1794310853091" group-title="约超联",约超联 | 巴卡 vs 约旦青年 | 1-0 | 直播28 | 直播28
+https://hello.ooo0ooo.top/live/4674168.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/28-v250.jpg?v=1794310853091" group-title="约超联",约超联 | 巴卡 vs 约旦青年 | 1-0 | 直播28 | 原声8
+https://pul-tenm.gkykp.com/live/sd-1-4674168.m3u8?txSecret=805b51893eb715deb77d9be8266bff1f&txTime=6B366670
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/29-v236.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 阿尔米纳 vs 巴格达警察 | 0-1 | 直播29 | 直播29
 https://hello.ooo0ooo.top/live/4626234.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/29-v236.jpg?v=1794310853091" group-title="伊拉超",伊拉超 | 阿尔米纳 vs 巴格达警察 | 0-1 | 直播29 | 原声10
-https://pul-tenm.gkykp.com/live/sd-1-4626234.m3u8?txSecret=597574fac94e074f31d0cda4c5cb0286&txTime=6B366328
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v439.jpg?v=1794310853091" group-title="土女篮",土女篮 | 伯塔斯女篮 vs 埃姆拉克女篮 | 13-20 | 直播6 | 直播6
+https://pul-tenm.gkykp.com/live/sd-1-4626234.m3u8?txSecret=9a5214ace8e9927f02eff1c331963f6a&txTime=6B366670
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v439.jpg?v=1794310853091" group-title="土女篮",土女篮 | 伯塔斯女篮 vs 埃姆拉克女篮 | 27-27 | 直播6 | 直播6
 https://hello.ooo0ooo.top/live/3964424.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v439.jpg?v=1794310853091" group-title="土女篮",土女篮 | 伯塔斯女篮 vs 埃姆拉克女篮 | 13-20 | 直播6 | 原声1
-https://pul-tenm.gkykp.com/live/sd-2-3964424.m3u8?txSecret=648b4e1bd7d94df6ae0f98dbf0b0a82a&txTime=6B366328
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v439.jpg?v=1794310853091" group-title="土女篮",土女篮 | 伯塔斯女篮 vs 埃姆拉克女篮 | 13-20 | 直播6 | 高清6
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v439.jpg?v=1794310853091" group-title="土女篮",土女篮 | 伯塔斯女篮 vs 埃姆拉克女篮 | 27-27 | 直播6 | 原声1
+https://pul-tenm.gkykp.com/live/sd-2-3964424.m3u8?txSecret=4801c9de6df05959cf15fd41339c043f&txTime=6B366670
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v439.jpg?v=1794310853091" group-title="土女篮",土女篮 | 伯塔斯女篮 vs 埃姆拉克女篮 | 27-27 | 直播6 | 高清6
 https://hello.ooo0ooo.top/play/3964424.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/28-v250.jpg?v=1794310853091" group-title="约超联",约超联 | 巴卡 vs 约旦青年 | 0-0 | 直播28 | 直播28
-https://hello.ooo0ooo.top/live/4674168.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/28-v250.jpg?v=1794310853091" group-title="约超联",约超联 | 巴卡 vs 约旦青年 | 0-0 | 直播28 | 原声8
-https://pul-tenm.gkykp.com/live/sd-1-4674168.m3u8?txSecret=d4092aad27f2d722a576f95542060608&txTime=6B366328
