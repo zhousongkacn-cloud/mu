@@ -1,15 +1,17 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/26-v261.jpg?v=1794310853091" group-title="泰联杯",泰联杯 | 大城府 vs 拉查武里 | 0-0 | 直播26 | 直播26
-https://hello.ooo0ooo.top/live/4673707.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/26-v261.jpg?v=1794310853091" group-title="泰联杯",泰联杯 | 大城府 vs 拉查武里 | 0-0 | 直播26 | 原声2
-https://pul-tenm.gkykp.com/live/sd-1-4673707.m3u8?txSecret=3fb1c813e409c889ff290b0447faf958&txTime=6B360EC8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/25-v271.jpg?v=1794310853091" group-title="柬杯",柬杯 | 基里翁索森梅 vs 里非FC | 0-0 | 直播25 | 直播25
-https://hello.ooo0ooo.top/live/4689757.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/25-v271.jpg?v=1794310853091" group-title="柬杯",柬杯 | 基里翁索森梅 vs 里非FC | 0-0 | 直播25 | 原声1
-https://pul-tenm.gkykp.com/live/sd-1-4689757.m3u8?txSecret=bde174b960b5f499eeb12366532d865a&txTime=6B360EC8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/25-v271.jpg?v=1794310853091" group-title="柬杯",柬杯 | 基里翁索森梅 vs 里非FC | 0-0 | 直播25 | 高清25
-https://hello.ooo0ooo.top/play/4689757.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v478.jpg?v=1794310853091" group-title="越青锦U19",越青锦U19 | PVF越南U19 vs 河内公安U19 | 1-1 | 直播3 | 直播3
 https://hello.ooo0ooo.top/live/4689935.m3u8
 #EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v478.jpg?v=1794310853091" group-title="越青锦U19",越青锦U19 | PVF越南U19 vs 河内公安U19 | 1-1 | 直播3 | 原声4
-https://pul-tenm.gkykp.com/live/sd-1-4689935.m3u8?txSecret=d644cd7dcba0593e5a6f9f53edc79a19&txTime=6B360EC8
+https://pul-tenm.gkykp.com/live/sd-1-4689935.m3u8?txSecret=76207eb1f7bf8bc70487c629a5441766&txTime=6B361210
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/25-v271.jpg?v=1794310853091" group-title="柬杯",柬杯 | 基里翁索森梅 vs 里非FC | 0-0 | 直播25 | 直播25
+https://hello.ooo0ooo.top/live/4689757.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/25-v271.jpg?v=1794310853091" group-title="柬杯",柬杯 | 基里翁索森梅 vs 里非FC | 0-0 | 直播25 | 原声1
+https://pul-tenm.gkykp.com/live/sd-1-4689757.m3u8?txSecret=9669d4493ec464a97afbde3517417d16&txTime=6B361210
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/25-v271.jpg?v=1794310853091" group-title="柬杯",柬杯 | 基里翁索森梅 vs 里非FC | 0-0 | 直播25 | 高清25
+https://hello.ooo0ooo.top/play/4689757.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/26-v261.jpg?v=1794310853091" group-title="泰联杯",泰联杯 | 大城府 vs 拉查武里 | 0-0 | 直播26 | 直播26
+https://hello.ooo0ooo.top/live/4673707.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/26-v261.jpg?v=1794310853091" group-title="泰联杯",泰联杯 | 大城府 vs 拉查武里 | 0-0 | 直播26 | 原声2
+https://pul-tenm.gkykp.com/live/sd-1-4673707.m3u8?txSecret=2b05de64515e2e5a2850d3a04c740d64&txTime=6B361210
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/821-v63.jpg?v=1794310853091" group-title="澳NBL",澳NBL | 布里斯班子弹 vs 阿德莱德36人 | 0-0 | 高清5 | 高清5
+https://hello.ooo0ooo.top/play/3925914.m3u8
