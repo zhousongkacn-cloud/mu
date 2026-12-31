@@ -1,5 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v484.jpg?v=1794310853091" group-title="澳NBL",澳NBL | 伊拉瓦拉老鹰 vs 东南墨尔本凤凰 | 55-57 | 直播3 | 直播3
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v472.jpg?v=1794310853091" group-title="澳超",澳超 | 中央海岸水手 vs 墨尔本城 | 0-0 | 直播1 | 直播1
+https://hello.ooo0ooo.top/live/4590416.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v472.jpg?v=1794310853091" group-title="澳超",澳超 | 中央海岸水手 vs 墨尔本城 | 0-0 | 直播1 | 原声3
+https://pul-tenm.gkykp.com/live/hd-en-1-4590416.m3u8?txSecret=16dcff93e1350f7ca981848137359998&txTime=6B375D00
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v472.jpg?v=1794310853091" group-title="澳超",澳超 | 中央海岸水手 vs 墨尔本城 | 0-0 | 直播1 | 高清1
+https://hello.ooo0ooo.top/play/4590416.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v484.jpg?v=1794310853091" group-title="澳NBL",澳NBL | 伊拉瓦拉老鹰 vs 东南墨尔本凤凰 | 72-68 | 直播3 | 直播3
 https://hello.ooo0ooo.top/live/3925917.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v484.jpg?v=1794310853091" group-title="澳NBL",澳NBL | 伊拉瓦拉老鹰 vs 东南墨尔本凤凰 | 55-57 | 直播3 | 原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3925917.m3u8?txSecret=537e364385fa634651f452900f509f4e&txTime=6B375940
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v484.jpg?v=1794310853091" group-title="澳NBL",澳NBL | 伊拉瓦拉老鹰 vs 东南墨尔本凤凰 | 72-68 | 直播3 | 原声2
+https://pul-tenm.gkykp.com/live/hd-en-2-3925917.m3u8?txSecret=79637574de5f8518c97b2a0df77f60c2&txTime=6B375D00
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v484.jpg?v=1794310853091" group-title="澳NBL",澳NBL | 伊拉瓦拉老鹰 vs 东南墨尔本凤凰 | 72-68 | 直播3 | 高清3
+https://hello.ooo0ooo.top/play/3925917.m3u8
